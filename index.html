@@ -6,10 +6,10 @@
   <title>Về Miền Ví Giặm Giận Thương — Megastory Dân ca Nghệ Tĩnh</title>
   <meta name="description" content="Hành trình khám phá Dân ca Ví, Giặm Nghệ Tĩnh — Di sản văn hóa phi vật thể đại diện của nhân loại qua 4 chương tương tác đa phương tiện." />
 
-  <!-- Google Fonts: Display + Birthstone (font phụ chính thức) + Quicksand (nội dung) -->
+  <!-- Google Fonts: Display + Playfair Display (serif cover) + Birthstone (viết tay) + Quicksand (nội dung) -->
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:ital,wght@0,400;0,500;0,600;0,700;0,800;0,900;1,400&family=Birthstone&family=Quicksand:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:ital,wght@0,400;0,500;0,600;0,700;0,800;0,900;1,400&family=Birthstone&family=Playfair+Display:wght@600;700;800&family=Quicksand:wght@400;500;600;700&display=swap" rel="stylesheet" />
 
   <link rel="stylesheet" href="css/style.css" />
 </head>
@@ -45,137 +45,324 @@
          TRANG CHỦ (#home)
     ========================================================== -->
     <section id="home" class="page-view is-active" aria-labelledby="heroTitle">
-      <!-- COVER MINH HỌA CHUYỂN ĐỘNG: Núi Hồng Lĩnh • Cánh đồng • Sông Lam • Thuyền • Hoa sen nở & rơi cánh -->
+      <!-- COVER TRANG CHỦ: Núi đồi trập trùng & sương mù • Đồng lúa mạ non (& 3 nông dân) • Sông Lam (Cô lái đò chở bó sen & Cụm sen nở phải) -->
       <div class="hero-cover">
-        <div class="petal-rain" id="petalRain" aria-hidden="true"></div>
-
-        <!-- Lớp cảnh quan SVG động -->
-        <svg class="hero-scene" viewBox="0 0 1440 760" preserveAspectRatio="xMidYMax slice" aria-hidden="true">
+        <svg class="hero-scene" viewBox="0 0 1440 720" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
           <defs>
-            <linearGradient id="skyGrad" x1="0" y1="0" x2="0" y2="1">
-              <stop offset="0%" stop-color="#D0D9AF" />
-              <stop offset="55%" stop-color="#A8C58A" />
-              <stop offset="100%" stop-color="#78965D" />
+            <linearGradient id="skyRef" x1="0" y1="0" x2="0" y2="1">
+              <stop offset="0%" stop-color="#CFD8B8" />
+              <stop offset="100%" stop-color="#E5EBD4" />
             </linearGradient>
-            <linearGradient id="riverGrad" x1="0" y1="0" x2="1" y2="1">
-              <stop offset="0%" stop-color="#6F9460" />
-              <stop offset="50%" stop-color="#5B8052" />
-              <stop offset="100%" stop-color="#486943" />
+            <radialGradient id="sunRef" cx="50%" cy="50%" r="50%">
+              <stop offset="0%" stop-color="#FCE79D" />
+              <stop offset="70%" stop-color="#F1D07B" stop-opacity="0.82" />
+              <stop offset="100%" stop-color="#F1D07B" stop-opacity="0" />
+            </radialGradient>
+            <radialGradient id="mistCenter" cx="50%" cy="48%" r="48%">
+              <stop offset="0%" stop-color="#EDF2DF" stop-opacity="0.96" />
+              <stop offset="68%" stop-color="#E4EBD3" stop-opacity="0.72" />
+              <stop offset="100%" stop-color="#E4EBD3" stop-opacity="0" />
+            </radialGradient>
+            <linearGradient id="fieldRef" x1="0" y1="0" x2="0" y2="1">
+              <stop offset="0%" stop-color="#B8D096" />
+              <stop offset="100%" stop-color="#A4C280" />
             </linearGradient>
-            <linearGradient id="sunGrad" x1="0" y1="0" x2="0" y2="1">
-              <stop offset="0%" stop-color="#F7DF9B" />
-              <stop offset="100%" stop-color="#E8B957" />
+            <linearGradient id="riverRef" x1="0" y1="0" x2="1" y2="1">
+              <stop offset="0%" stop-color="#B9CFC4" />
+              <stop offset="50%" stop-color="#9EB9AC" />
+              <stop offset="100%" stop-color="#8CA99B" />
             </linearGradient>
-            <linearGradient id="lotusPink" x1="0" y1="0" x2="0" y2="1">
-              <stop offset="0%" stop-color="#F2C6BE" />
-              <stop offset="100%" stop-color="#D99A91" />
+            <linearGradient id="lotusPetalOut" x1="0" y1="0" x2="0" y2="1">
+              <stop offset="0%" stop-color="#E5A298" />
+              <stop offset="100%" stop-color="#C67E75" />
             </linearGradient>
+            <linearGradient id="lotusPetalIn" x1="0" y1="0" x2="0" y2="1">
+              <stop offset="0%" stop-color="#F4C7BF" />
+              <stop offset="100%" stop-color="#D9948B" />
+            </linearGradient>
+            <!-- Pattern mạ lúa non đều đặn trên cánh đồng -->
+            <pattern id="riceSprouts" width="28" height="18" patternUnits="userSpaceOnUse">
+              <path d="M5 14 L3 7 M5 14 L6 6 M5 14 L9 8" stroke="#6E9252" stroke-width="1.35" stroke-linecap="round" fill="none" opacity="0.65" />
+              <path d="M19 15 L17 9 M19 15 L20 8 M19 15 L23 10" stroke="#769A5A" stroke-width="1.25" stroke-linecap="round" fill="none" opacity="0.58" />
+            </pattern>
           </defs>
 
-          <!-- Trời & Vầng trăng/mặt trời vàng nghệ -->
-          <rect width="1440" height="760" fill="url(#skyGrad)" />
-          <circle cx="720" cy="240" r="145" fill="url(#sunGrad)" opacity="0.88" class="hero-sun" />
+          <!-- =======================================================
+               LỚP 1: BẦU TRỜI, MẶT TRỜI, MÂY & NÚI ĐỒI TRẬP TRÙNG TỰ NHIÊN
+          ======================================================== -->
+          <rect x="0" y="0" width="1440" height="450" fill="url(#skyRef)" />
 
-          <!-- Mây trôi nhẹ -->
-          <g class="cloud-drift" opacity="0.55" fill="#F6F7EE">
-            <path d="M120 140 Q160 115 210 135 Q250 115 290 140 Q320 145 310 160 L110 160 Q100 148 120 140 Z" />
-            <path d="M1040 120 Q1090 95 1150 118 Q1195 100 1245 125 Q1270 132 1260 146 L1030 146 Z" />
+          <!-- Mặt trời vàng dịu sau đỉnh núi bên phải -->
+          <circle cx="990" cy="118" r="115" fill="url(#sunRef)" />
+          <circle cx="990" cy="118" r="72" fill="#F6DC8C" opacity="0.92" />
+
+          <!-- Mây phẳng trôi nhẹ -->
+          <g class="cloud-drift" fill="#F1F4E2" opacity="0.82">
+            <path d="M-20 92 L265 92 Q248 72 204 74 Q176 54 128 66 Q84 42 28 62 Q0 62 -20 75 Z" />
+            <path d="M700 102 L935 102 Q915 86 882 90 Q856 70 816 84 Q785 78 760 92 Q728 88 700 102 Z" opacity="0.72" />
+            <path d="M1070 92 L1460 92 L1460 32 Q1405 24 1352 42 Q1295 48 1255 70 Q1200 68 1162 80 Q1112 78 1070 92 Z" />
           </g>
 
-          <!-- Xa xa: Dãy núi Hồng Lĩnh nhiều lớp -->
-          <path d="M0 445 Q160 325 320 390 Q480 285 650 375 Q830 270 1010 365 Q1190 295 1440 395 L1440 500 L0 500 Z" fill="#6D8C56" opacity="0.55" />
-          <path d="M0 475 Q220 370 430 435 Q620 355 810 430 Q1040 345 1250 425 Q1360 395 1440 425 L1440 520 L0 520 Z" fill="#5D7B48" opacity="0.72" />
+          <!-- Dãy núi xa mờ (xanh xám) -->
+          <path d="M-10 270 L-10 175 Q130 120 250 62 Q325 28 380 48 Q455 82 570 112 Q675 135 775 162 L775 270 Z" fill="#AEBEA2" />
+          <path d="M1060 270 Q1165 138 1270 98 Q1325 84 1380 112 Q1420 132 1450 148 L1450 270 Z" fill="#A6B79A" />
 
-          <!-- Cánh đồng lúa & Hình bóng người nông dân lao động -->
-          <path d="M0 495 Q360 465 720 495 Q1080 525 1440 485 L1440 565 L0 565 Z" fill="#90B070" />
-          <path d="M0 522 Q400 498 820 524 Q1140 540 1440 512 L1440 572 L0 572 Z" fill="#A8C58A" />
-          <!-- Nông dân đội nón lá trên cánh đồng -->
-          <g fill="#493023" opacity="0.82">
-            <!-- Người 1: cúi cuốc đất -->
-            <path d="M222 496 L236 487 L250 496 Z" />
-            <path d="M233 496 Q240 508 232 522 L226 522 L229 508 L220 516 L216 513 L228 501 Z" />
-            <line x1="214" y1="511" x2="205" y2="525" stroke="#493023" stroke-width="2.5" />
-            <!-- Người 2: cầm thúng -->
-            <path d="M294 490 L308 481 L322 490 Z" />
-            <path d="M304 491 L312 491 L316 521 L301 521 Z" />
-            <ellipse cx="321" cy="507" rx="9" ry="5" fill="#795039" />
-            <!-- Người 3 bên phải -->
-            <path d="M1142 494 L1156 485 L1170 494 Z" />
-            <path d="M1152 495 L1160 495 L1164 522 L1149 522 Z" />
-            <line x1="1162" y1="504" x2="1177" y2="523" stroke="#493023" stroke-width="2.5" />
+          <!-- Dãy núi trung (xanh lá tươi) -->
+          <path d="M-10 300 Q165 158 315 128 Q430 108 535 140 Q640 170 730 178 Q820 120 920 104 Q1000 92 1090 130 Q1160 158 1230 220 L1230 300 Z" fill="#95B572" />
+
+          <!-- Đồi gần bên trái & bên phải uốn lượn mềm mại nối liền qua thung lũng sương mờ -->
+          <path d="M-10 448 L-10 185 Q75 170 165 205 Q290 250 460 272 Q720 300 970 258 Q1125 225 1285 118 Q1350 112 1450 154 L1450 448 Z" fill="#739158" opacity="0.82" />
+
+          <!-- Đồi thoai thoải tầng thấp (màu xanh non xen sương mờ) trải mượt toàn chiều ngang -->
+          <path d="M-10 448 L-10 235 Q180 252 420 295 Q720 340 1060 288 Q1280 256 1450 238 L1450 448 Z" fill="#9EBC7C" opacity="0.62" />
+          <path d="M-10 448 Q240 315 510 365 Q720 400 940 355 Q1190 305 1450 285 L1450 448 Z" fill="#B5CE95" opacity="0.48" />
+
+          <!-- Rặng cây nhỏ trên sườn đồi trái & phải tạo chiều sâu -->
+          <g fill="#5F7948" opacity="0.72">
+            <path d="M180 245 Q186 216 193 245 Q199 226 205 245 Q214 234 222 245 Z" />
+            <path d="M1165 256 Q1171 224 1178 256 Q1185 215 1193 256 Q1200 232 1207 256 Z" />
           </g>
 
-          <!-- Dòng sông Lam -->
-          <rect x="0" y="555" width="1440" height="205" fill="url(#riverGrad)" />
-          <g class="water-waves" fill="none" stroke="#D0D9AF" stroke-width="2" opacity="0.45">
-            <path d="M40 605 Q110 595 180 605 T320 605 T460 605" />
-            <path d="M560 635 Q640 623 720 635 T880 635 T1040 635" />
-            <path d="M980 592 Q1050 582 1120 592 T1260 592 T1400 592" />
-            <path d="M180 690 Q260 678 340 690 T500 690" />
-            <path d="M840 705 Q920 695 1000 705 T1160 705" />
+          <!-- Vầng sương sáng dịu ở trung tâm giúp tiêu đề cực kỳ nổi bật mà vẫn hòa quyện -->
+          <ellipse cx="720" cy="308" rx="680" ry="152" fill="url(#mistCenter)" />
+
+          <!-- Rặng cây / bờ tre xa tách biệt rõ đồi núi & cánh đồng -->
+          <path d="M0 448 L0 412 Q28 402 58 418 Q92 432 136 426 Q175 416 216 428 Q275 438 328 428 Q372 418 422 426 Q472 434 528 436 L965 436 Q1030 422 1095 428 Q1152 418 1212 424 Q1280 408 1352 418 Q1405 408 1440 416 L1440 448 Z" fill="#6D8553" />
+
+          <!-- =======================================================
+               LỚP 2: CÁNH ĐỒNG LÚA MẠ NON PHÂN Ô RÕ RỆT + 3 NÔNG DÂN
+          ======================================================== -->
+          <!-- Nền sông Lam bên dưới để đường bờ ruộng cong cắt nổi bật -->
+          <rect x="0" y="446" width="1440" height="274" fill="url(#riverRef)" />
+
+          <!-- Bờ đất xanh đậm tạo chiều dày giữa đồng ruộng & sông -->
+          <path d="M0 446 L1440 446 L1440 470 Q1210 470 1095 486 Q1018 498 1020 516 Q1022 536 1032 548 Q1040 574 915 578 Q720 584 465 580 Q220 576 0 608 Z" fill="#6A8852" />
+
+          <!-- Mặt cánh đồng lúa xanh sáng + họa tiết hàng mạ non -->
+          <path id="paddyShape" d="M0 446 L1440 446 L1440 460 Q1200 460 1090 474 Q1008 486 1010 506 Q1012 522 1020 534 Q1026 556 908 560 Q710 566 460 562 Q215 558 0 584 Z" fill="url(#fieldRef)" />
+          <path d="M0 446 L1440 446 L1440 460 Q1200 460 1090 474 Q1008 486 1010 506 Q1012 522 1020 534 Q1026 556 908 560 Q710 566 460 562 Q215 558 0 584 Z" fill="url(#riceSprouts)" />
+
+          <!-- Đường bờ thửa ruộng phối cảnh -->
+          <g stroke="#82A265" stroke-width="1.6" opacity="0.85" fill="none">
+            <line x1="0" y1="480" x2="1040" y2="480" />
+            <line x1="0" y1="518" x2="1015" y2="518" />
+            <line x1="180" y1="446" x2="45" y2="574" />
+            <line x1="355" y1="446" x2="295" y2="562" />
+            <line x1="535" y1="446" x2="508" y2="562" />
+            <line x1="785" y1="446" x2="815" y2="562" />
+            <line x1="945" y1="446" x2="1008" y2="534" />
+            <line x1="1120" y1="446" x2="1175" y2="466" />
           </g>
 
-          <!-- Con thuyền gỗ bồng bềnh trên sông Lam -->
-          <g class="hero-boat" transform="translate(880, 582)">
-            <path d="M0 24 Q85 48 188 20 L166 42 Q88 58 18 40 Z" fill="#493023" />
-            <path d="M22 24 Q88 38 164 21 L156 32 Q88 45 28 32 Z" fill="#795039" />
-            <!-- Mui thuyền -->
-            <path d="M55 24 Q92 -6 130 22 Z" fill="#A87E5A" stroke="#493023" stroke-width="2" />
-            <!-- Người chèo đò đội nón lá -->
-            <path d="M142 6 L154 -3 L166 6 Z" fill="#E8B957" />
-            <path d="M149 7 L158 7 L160 24 L147 24 Z" fill="#493023" />
-            <line x1="158" y1="15" x2="188" y2="54" stroke="#493023" stroke-width="3" stroke-linecap="round" />
-            <!-- Bó sen trên mũi thuyền -->
-            <circle cx="38" cy="18" r="7" fill="#D99A91" />
-            <circle cx="48" cy="16" r="6" fill="#F2C6BE" />
-          </g>
-
-          <!-- Lá sen & Hoa sen nở đung đưa ở tiền cảnh -->
-          <g class="lotus-sway lotus-sway--left" transform="translate(170, 675)">
-            <ellipse cx="0" cy="25" rx="74" ry="20" fill="#527442" />
-            <ellipse cx="86" cy="34" rx="52" ry="15" fill="#668A52" />
-            <path d="M22 25 Q26 -25 22 -65" stroke="#456638" stroke-width="5" fill="none" />
-            <!-- Bông sen nở -->
-            <g class="lotus-bloom" transform="translate(22, -68)">
-              <ellipse cx="-26" cy="6" rx="14" ry="26" transform="rotate(-48 -26 6)" fill="#D99A91" />
-              <ellipse cx="26" cy="6" rx="14" ry="26" transform="rotate(48 26 6)" fill="#D99A91" />
-              <ellipse cx="-14" cy="0" rx="14" ry="30" transform="rotate(-22 -14 0)" fill="url(#lotusPink)" />
-              <ellipse cx="14" cy="0" rx="14" ry="30" transform="rotate(22 14 0)" fill="url(#lotusPink)" />
-              <ellipse cx="0" cy="-4" rx="14" ry="34" fill="#F6D5CE" />
-              <circle cx="0" cy="4" r="9" fill="#E8B957" />
+          <!-- 3 NGƯỜI NÔNG DÂN Ở GIỮA CÁNH ĐỒNG (CHUYỂN ĐỘNG NHẸ NHÀNG) -->
+          <!-- Nông dân 1 (Trái): Cuốc đất -->
+          <g class="farmer-hoe" transform="translate(515, 420)">
+            <ellipse cx="26" cy="108" rx="22" ry="5" fill="#6F8C56" opacity="0.45" />
+            <path d="M20 72 L15 104 M31 72 L36 104" stroke="#E5C09B" stroke-width="5" stroke-linecap="round" />
+            <path d="M16 64 L35 64 L38 92 L28 92 L25 76 L21 92 L12 92 Z" fill="#3B2518" />
+            <g class="farmer-hoe__upper">
+              <path d="M15 36 Q26 32 36 38 L37 66 L15 66 Z" fill="#7C5338" />
+              <path d="M22 22 L46 20 L40 34 Z" fill="#DFC394" stroke="#795039" stroke-width="1" />
+              <circle cx="34" cy="31" r="6" fill="#E5C09B" />
+              <g class="farmer-hoe__arm">
+                <path d="M29 44 L44 58" stroke="#6E462E" stroke-width="6" stroke-linecap="round" />
+                <line x1="35" y1="50" x2="77" y2="96" stroke="#493023" stroke-width="3.2" stroke-linecap="round" />
+                <path d="M74 92 L82 88 L72 103 L67 99 Z" fill="#3B2518" />
+              </g>
             </g>
           </g>
 
-          <g class="lotus-sway lotus-sway--right" transform="translate(1240, 680)">
-            <ellipse cx="0" cy="22" rx="78" ry="21" fill="#527442" />
-            <ellipse cx="-90" cy="32" rx="48" ry="14" fill="#668A52" />
-            <path d="M-10 20 Q-16 -22 -12 -58" stroke="#456638" stroke-width="5" fill="none" />
-            <g class="lotus-bloom" transform="translate(-12, -62)">
-              <ellipse cx="-24" cy="6" rx="13" ry="24" transform="rotate(-45 -24 6)" fill="#D99A91" />
-              <ellipse cx="24" cy="6" rx="13" ry="24" transform="rotate(45 24 6)" fill="#D99A91" />
-              <ellipse cx="-12" cy="0" rx="13" ry="28" transform="rotate(-20 -12 0)" fill="url(#lotusPink)" />
-              <ellipse cx="12" cy="0" rx="13" ry="28" transform="rotate(20 12 0)" fill="url(#lotusPink)" />
-              <ellipse cx="0" cy="-4" rx="13" ry="32" fill="#F6D5CE" />
-              <circle cx="0" cy="4" r="8" fill="#E8B957" />
+          <!-- Nông dân 2 (Giữa): Cấy / làm luống lúa -->
+          <g class="farmer-plant" transform="translate(682, 424)">
+            <ellipse cx="32" cy="104" rx="22" ry="5" fill="#6F8C56" opacity="0.45" />
+            <path d="M28 70 L24 100 M38 70 L44 100" stroke="#E5C09B" stroke-width="5" stroke-linecap="round" />
+            <path d="M24 62 L44 62 L48 88 L37 88 L33 74 L29 88 L20 88 Z" fill="#3B2518" />
+            <g class="farmer-plant__upper">
+              <path d="M18 40 Q32 30 46 42 L44 65 L22 65 Z" fill="#7C5338" />
+              <path d="M6 34 L24 18 L43 32 Z" fill="#6A4832" stroke="#493023" stroke-width="1" />
+              <circle cx="24" cy="36" r="5.5" fill="#E5C09B" />
+              <g class="farmer-plant__arm">
+                <path d="M25 46 L12 66" stroke="#6E462E" stroke-width="5.5" stroke-linecap="round" />
+                <line x1="22" y1="56" x2="-12" y2="96" stroke="#493023" stroke-width="3" stroke-linecap="round" />
+                <path d="M-12 92 L-19 98 L-9 104 L-4 97 Z" fill="#3B2518" />
+              </g>
             </g>
-            <!-- Búp sen nhỏ -->
-            <path d="M52 18 Q58 -10 56 -32" stroke="#456638" stroke-width="4" fill="none" />
-            <ellipse cx="56" cy="-38" rx="9" ry="18" fill="#D99A91" />
+          </g>
+
+          <!-- Nông dân 3 (Phải): Cầm thúng -->
+          <g class="farmer-basket" transform="translate(840, 420)">
+            <ellipse cx="24" cy="108" rx="18" ry="5" fill="#6F8C56" opacity="0.45" />
+            <path d="M20 72 L18 104 M29 72 L30 104" stroke="#E5C09B" stroke-width="4.8" stroke-linecap="round" />
+            <path d="M16 62 L34 62 L35 94 L16 94 Z" fill="#3B2518" />
+            <g class="farmer-basket__body">
+              <path d="M14 36 Q24 32 34 36 L36 65 L12 65 Z" fill="#7C5338" />
+              <circle cx="24" cy="28" r="6" fill="#E5C09B" />
+              <path d="M7 24 L24 11 L41 24 Z" fill="#E5CA9B" stroke="#795039" stroke-width="1" />
+              <path d="M28 50 Q42 46 56 50 Q54 67 42 69 Q30 68 28 50 Z" fill="#A9744F" stroke="#5A3923" stroke-width="1.3" />
+              <ellipse cx="42" cy="50" rx="14" ry="4" fill="#C9966B" />
+              <path class="farmer-basket__hand" d="M31 44 Q40 46 47 54" stroke="#6E462E" stroke-width="4.5" fill="none" stroke-linecap="round" />
+            </g>
+          </g>
+
+          <!-- =======================================================
+               LỚP 3: SÔNG LAM, CÔ LÁI ĐÒ CHỞ BÓ SEN, LÁ SEN TRÔI & CỤM SEN PHẢI
+          ======================================================== -->
+          <!-- Đường dòng chảy sông Lam -->
+          <g class="water-waves" fill="none" stroke="#D7E4DC" stroke-width="2.2" opacity="0.72" stroke-linecap="round">
+            <path d="M1080 510 Q1165 500 1265 506 T1430 500" />
+            <path d="M1045 534 Q1125 524 1220 530" />
+            <path d="M780 600 Q920 594 1030 574 Q1080 562 1125 550" />
+            <path d="M0 638 Q140 624 295 630 T620 628 T915 616" />
+            <path d="M55 680 Q210 668 390 676 T740 666" />
+          </g>
+
+          <!-- CÁC LÁ SEN NHỎ TRÔI TRÊN MẶT SÔNG Ở GIỮA -->
+          <g class="floating-pads">
+            <ellipse cx="660" cy="638" rx="42" ry="13" fill="#86A46A" stroke="#62804C" stroke-width="1.4" />
+            <ellipse cx="745" cy="678" rx="48" ry="15" fill="#7D9B62" stroke="#5A7746" stroke-width="1.4" />
+            <ellipse cx="818" cy="636" rx="28" ry="9" fill="#8AA86E" opacity="0.9" />
+            <ellipse cx="912" cy="674" rx="44" ry="14" fill="#82A066" stroke="#5E7B48" stroke-width="1.4" />
+            <ellipse cx="980" cy="638" rx="34" ry="11" fill="#8AA86E" opacity="0.92" />
+          </g>
+
+          <!-- CON THUYỀN GỖ CÓ CÔ LÁI ĐÒ CHÈO THUYỀN & CHỞ BÓ HOA SEN HỒNG (BÊN TRÁI) -->
+          <g class="hero-boat">
+            <!-- Bóng & sóng dưới thuyền -->
+            <ellipse cx="205" cy="158" rx="195" ry="16" fill="#6F8C7E" opacity="0.45" />
+            <path d="M20 165 Q195 182 385 162" stroke="#D5E2DA" stroke-width="2.2" fill="none" opacity="0.72" />
+
+            <!-- CÔ LÁI ĐÒ (Áo bà ba nâu, nón lá, mái chèo khua nước) -->
+            <g class="boat-rower">
+              <!-- Tóc búi & khuôn mặt -->
+              <circle cx="112" cy="40" r="8" fill="#2E1C12" />
+              <circle cx="122" cy="34" r="12" fill="#E8C29E" />
+              <!-- Nón lá -->
+              <path d="M90 32 L120 6 L154 24 Z" fill="#E6CA9A" stroke="#795039" stroke-width="1.4" />
+              <!-- Thân áo bà ba nâu đậm -->
+              <path d="M100 50 Q122 44 140 52 L146 108 L92 108 Z" fill="#4A2D1B" />
+              <!-- Quần tối ngồi trong thuyền -->
+              <path d="M108 102 L166 104 L172 126 L100 124 Z" fill="#2B1A10" />
+              <!-- Tay chèo & Mái chèo chuyển động nhịp nhàng -->
+              <g class="boat-oar">
+                <path d="M110 66 L138 90" stroke="#5E3A24" stroke-width="11" stroke-linecap="round" />
+                <path d="M135 64 L156 78" stroke="#5E3A24" stroke-width="9" stroke-linecap="round" />
+                <!-- Mái chèo gỗ dài nhúng xuống mặt sông -->
+                <line x1="168" y1="62" x2="36" y2="180" stroke="#795039" stroke-width="5.5" stroke-linecap="round" />
+                <path d="M46 164 L18 186 Q12 192 24 196 L56 174 Z" fill="#8C5F40" stroke="#493023" stroke-width="1.5" />
+              </g>
+            </g>
+
+            <!-- BÓ HOA SEN HỒNG TƯƠI NẰM ĐẦY ĐẶN TRƯỚC MŨI THUYỀN -->
+            <g transform="translate(182, 54)">
+              <!-- Cuống sen xanh bó ngang -->
+              <g stroke="#547642" stroke-width="4.5" stroke-linecap="round">
+                <line x1="0" y1="54" x2="122" y2="34" />
+                <line x1="6" y1="60" x2="136" y2="44" />
+                <line x1="12" y1="66" x2="128" y2="54" />
+                <line x1="18" y1="48" x2="115" y2="24" />
+              </g>
+              <!-- Nhiều bông sen hồng xếp chụm nở rộ ở đầu bó -->
+              <g transform="translate(115, 22)">
+                <ellipse cx="0" cy="-6" rx="22" ry="13" transform="rotate(-25)" fill="#E6A198" />
+                <ellipse cx="18" cy="-12" rx="21" ry="12" transform="rotate(15)" fill="#F3C5BD" />
+                <ellipse cx="32" cy="2" rx="23" ry="13" transform="rotate(32)" fill="#DC8F86" />
+                <ellipse cx="6" cy="14" rx="22" ry="12" transform="rotate(-10)" fill="#F0BCB4" />
+                <ellipse cx="28" cy="20" rx="21" ry="12" transform="rotate(20)" fill="#E39B92" />
+                <ellipse cx="44" cy="10" rx="19" ry="11" transform="rotate(42)" fill="#F5CCC4" />
+                <circle cx="14" cy="4" r="6" fill="#F2CF5E" />
+                <circle cx="32" cy="14" r="5.5" fill="#F2CF5E" />
+              </g>
+            </g>
+
+            <!-- Thân ngoài thuyền gỗ mộc che phần chân cô lái đò -->
+            <path d="M0 78 Q195 124 410 98 Q372 156 282 160 Q128 164 46 136 Q16 118 0 78 Z" fill="#7D5539" stroke="#493023" stroke-width="2.2" />
+            <path d="M22 104 Q198 144 384 122" stroke="#5D3C25" stroke-width="2" fill="none" opacity="0.75" />
+            <path d="M40 126 Q198 158 355 142" stroke="#5D3C25" stroke-width="1.8" fill="none" opacity="0.65" />
+            <!-- Mép trong lòng thuyền -->
+            <path d="M12 80 Q198 118 394 98" stroke="#493023" stroke-width="3" fill="none" />
+          </g>
+
+          <!-- CỤM HOA SEN TIỀN CẢNH BÊN PHẢI (NỞ BUNG -> ĐUNG ĐƯA -> RỤNG CÁNH -> LẶP LẠI) -->
+          <g class="lotus-corner" transform="translate(990, 398)">
+            <!-- Lá sen lớn ở phía sau bên phải -->
+            <g class="leaf-sway">
+              <path d="M350 280 Q346 170 356 85" stroke="#527141" stroke-width="6" fill="none" />
+              <path d="M275 82 Q335 28 425 48 Q452 84 415 112 Q355 128 292 104 Z" fill="#7D9C63" stroke="#587645" stroke-width="2" />
+              <path d="M356 85 L312 68 M356 85 L395 62 M356 85 L408 92 M356 85 L318 98" stroke="#9BB97E" stroke-width="1.5" opacity="0.7" />
+            </g>
+
+            <!-- Lá sen trung & tiền cảnh -->
+            <path d="M168 186 Q210 140 278 160 Q296 198 242 214 Q182 218 168 186 Z" fill="#95B476" stroke="#68854E" stroke-width="1.8" />
+            <ellipse cx="105" cy="242" rx="108" ry="48" fill="#82A066" stroke="#5E7B48" stroke-width="2" />
+            <path d="M105 242 L35 224 M105 242 L175 220 M105 242 L152 268 M105 242 L56 270" stroke="#A8C58A" stroke-width="1.6" opacity="0.65" />
+            <ellipse cx="342" cy="246" rx="115" ry="54" fill="#6D8A55" stroke="#4D683A" stroke-width="2" />
+
+            <!-- Gương sen -->
+            <g class="leaf-sway">
+              <path d="M62 248 Q58 205 64 166" stroke="#537141" stroke-width="4.5" fill="none" />
+              <ellipse cx="64" cy="160" rx="22" ry="10" transform="rotate(-24 64 160)" fill="#89A86A" stroke="#557242" stroke-width="1.5" />
+              <circle cx="58" cy="159" r="2.2" fill="#4D683A" />
+              <circle cx="65" cy="157" r="2.2" fill="#4D683A" />
+              <circle cx="71" cy="161" r="2.2" fill="#4D683A" />
+              <circle cx="62" cy="164" r="2.2" fill="#4D683A" />
+            </g>
+
+            <!-- 3 Búp sen -->
+            <g class="bud-sway">
+              <path d="M224 190 Q222 145 220 112" stroke="#537141" stroke-width="4" fill="none" />
+              <path d="M220 68 Q242 94 234 116 Q220 124 206 116 Q198 94 220 68 Z" fill="#DE9991" stroke="#B7726B" stroke-width="1.2" />
+              <path d="M220 68 Q228 96 220 118 Q212 96 220 68 Z" fill="#F2C3BB" />
+            </g>
+            <g class="bud-sway" style="animation-delay:-1.8s">
+              <path d="M408 210 Q412 165 412 132" stroke="#537141" stroke-width="4.5" fill="none" />
+              <path d="M412 84 Q434 112 426 136 Q412 144 398 136 Q390 112 412 84 Z" fill="#D99088" stroke="#B7726B" stroke-width="1.2" />
+            </g>
+            <g class="bud-sway" style="animation-delay:-3s">
+              <path d="M182 260 Q182 232 184 212" stroke="#537141" stroke-width="4" fill="none" />
+              <path d="M184 176 Q200 198 195 215 Q184 222 173 215 Q168 198 184 176 Z" fill="#E3A098" stroke="#B7726B" stroke-width="1.2" />
+            </g>
+
+            <!-- BÔNG SEN CHÍNH 1 (Góc phải tiền cảnh - Búp -> Nở bung -> Đung đưa -> Rụng cánh -> Lặp lại) -->
+            <g class="lotus-cluster lotus-cluster--1" transform="translate(335, 222)">
+              <ellipse class="petal-splash" cx="-85" cy="52" rx="26" ry="8" fill="none" stroke="#E8F0E8" stroke-width="2" />
+              <g class="lotus-stem-sway">
+                <path d="M0 58 Q-4 22 0 -10" stroke="#476638" stroke-width="6.5" fill="none" />
+                <g class="lotus-head" transform="translate(0, -14)">
+                  <ellipse class="lotus-core" cx="0" cy="-2" rx="24" ry="15" fill="#F2CF5E" stroke="#C99B32" stroke-width="1.5" />
+                  <ellipse class="petal petal--outer-l" cx="0" cy="-22" rx="20" ry="50" fill="url(#lotusPetalOut)" />
+                  <ellipse class="petal petal--outer-r" cx="0" cy="-22" rx="20" ry="50" fill="url(#lotusPetalOut)" />
+                  <ellipse class="petal petal--mid-l" cx="0" cy="-24" rx="18" ry="46" fill="url(#lotusPetalIn)" />
+                  <ellipse class="petal petal--mid-r" cx="0" cy="-24" rx="18" ry="46" fill="url(#lotusPetalIn)" />
+                  <ellipse class="petal petal--center" cx="0" cy="-26" rx="17" ry="48" fill="#F7CEC6" />
+                </g>
+              </g>
+              <ellipse class="shed-petal shed-petal--b" cx="-18" cy="-18" rx="11" ry="22" fill="#E5A298" />
+              <ellipse class="shed-petal shed-petal--a" cx="10" cy="-14" rx="10" ry="19" fill="#F2C3BB" />
+            </g>
+
+            <!-- BÔNG SEN CHÍNH 2 (Trung cảnh bên trái cụm sen - lệch pha) -->
+            <g class="lotus-cluster lotus-cluster--2" transform="translate(132, 164) scale(0.76)">
+              <ellipse class="petal-splash" cx="-64" cy="48" rx="22" ry="7" fill="none" stroke="#E8F0E8" stroke-width="2" />
+              <g class="lotus-stem-sway">
+                <path d="M0 78 Q3 30 0 -8" stroke="#476638" stroke-width="6" fill="none" />
+                <g class="lotus-head" transform="translate(0, -12)">
+                  <ellipse class="lotus-core" cx="0" cy="-2" rx="20" ry="12" fill="#F2CF5E" />
+                  <ellipse class="petal petal--outer-l" cx="0" cy="-20" rx="18" ry="44" fill="url(#lotusPetalOut)" />
+                  <ellipse class="petal petal--outer-r" cx="0" cy="-20" rx="18" ry="44" fill="url(#lotusPetalOut)" />
+                  <ellipse class="petal petal--mid-l" cx="0" cy="-22" rx="16" ry="40" fill="url(#lotusPetalIn)" />
+                  <ellipse class="petal petal--mid-r" cx="0" cy="-22" rx="16" ry="40" fill="url(#lotusPetalIn)" />
+                  <ellipse class="petal petal--center" cx="0" cy="-24" rx="15" ry="42" fill="#F7CEC6" />
+                </g>
+              </g>
+              <ellipse class="shed-petal shed-petal--b" cx="-16" cy="-14" rx="10" ry="19" fill="#E5A298" />
+            </g>
           </g>
         </svg>
 
-        <!-- Nội dung giữa Cover -->
-        <div class="hero-content">
-          <p class="hero-kicker">MEGASTORY ĐA PHƯƠNG TIỆN • DI SẢN VĂN HÓA PHI VẬT THỂ UNESCO</p>
-          <h1 id="heroTitle" class="hero-title">VỀ MIỀN VÍ GIẶM GIẬN THƯƠNG</h1>
-          <p class="hero-script">một đời thương câu ví giặm</p>
-          <p class="hero-sapo">
-            Từ bờ bãi ven sông Lam đến những mái nhà nép mình dưới chân núi Hồng, tiếng Ví, Giặm đã len vào đời sống người dân Nghệ Tĩnh tự thuở nào — mộc mạc mà sâu lắng, bền bỉ lưu truyền qua bao thế hệ.
-          </p>
-          <div class="hero-actions">
-            <button type="button" class="btn btn--primary" data-nav="chuong1">Bắt đầu hành trình — Chương I →</button>
-            <a href="#homeOverview" class="btn btn--ghost">Khám phá 4 chương ↓</a>
-          </div>
+        <!-- CHỈ CÓ TÊN MEGA STORY Ở GIỮA VẦNG SƯƠNG MỜ, KHÔNG KHUNG VIỀN TEXT -->
+        <div class="hero-title-wrap">
+          <p class="hero-title-script">Về miền</p>
+          <h1 id="heroTitle" class="hero-title">VÍ GIẶM GIẬN THƯƠNG...</h1>
         </div>
       </div>
 
@@ -185,8 +372,11 @@
           <span class="eyebrow">Hành trình 4 chương</span>
           <h2>Từ lời ru bên cánh võng đến nhịp sống đương đại</h2>
           <p>
-            Không cần ánh đèn sân khấu hay tiếng nhạc đệm, từng khúc hát Ví, Giặm đã cất lên giữa nhịp chèo thuyền, bên khung cửi đêm khuya, trong những buổi gặp gỡ nơi thôn quê. Chọn một chương bên dưới để lắng nghe, tương tác và cảm nhận trọn vẹn hồn cốt xứ Nghệ Tĩnh.
+            Từ bờ bãi ven sông Lam đến những mái nhà nép mình dưới chân núi Hồng, tiếng Ví, Giặm đã len vào đời sống người dân Nghệ Tĩnh tự thuở nào. Không cần ánh đèn sân khấu hay tiếng nhạc đệm, từng khúc hát đã cất lên giữa nhịp chèo thuyền, bên khung cửi đêm khuya, trong những buổi gặp gỡ nơi thôn quê.
           </p>
+          <div class="hero-actions" style="margin-top:20px;">
+            <button type="button" class="btn btn--primary" data-nav="chuong1">Bắt đầu hành trình — Chương I →</button>
+          </div>
         </div>
 
         <div class="chapter-grid">
