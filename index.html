@@ -1,0 +1,1015 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Về Miền Ví Giặm Giận Thương — Megastory Dân ca Nghệ Tĩnh</title>
+  <meta name="description" content="Hành trình khám phá Dân ca Ví, Giặm Nghệ Tĩnh — Di sản văn hóa phi vật thể đại diện của nhân loại qua 4 chương tương tác đa phương tiện." />
+
+  <!-- Google Fonts: Display + Birthstone (font phụ chính thức) + Quicksand (nội dung) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:ital,wght@0,400;0,500;0,600;0,700;0,800;0,900;1,400&family=Birthstone&family=Quicksand:wght@400;500;600;700&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <!-- Thanh tiến độ đọc -->
+  <div class="read-progress" aria-hidden="true"><div class="read-progress__bar" id="readProgressBar"></div></div>
+
+  <!-- =========================================================
+       THANH ĐIỀU HƯỚNG TRÊN (Nền xanh như yêu cầu)
+  ========================================================== -->
+  <header class="top-nav" role="banner">
+    <div class="top-nav__inner">
+      <a href="#home" class="brand" data-nav="home" aria-label="Về trang chủ">
+        <span class="brand__lotus" aria-hidden="true">✿</span>
+        <span class="brand__text">
+          <strong>VỀ MIỀN VÍ GIẶM</strong>
+          <small>Giận Thương • Nghệ Tĩnh</small>
+        </span>
+      </a>
+
+      <nav class="top-nav__links" aria-label="Điều hướng chính">
+        <button type="button" class="nav-btn is-active" data-nav="home">Trang chủ</button>
+        <button type="button" class="nav-btn" data-nav="chuong1">Chương I</button>
+        <button type="button" class="nav-btn" data-nav="chuong2">Chương II</button>
+        <button type="button" class="nav-btn" data-nav="chuong3">Chương III</button>
+        <button type="button" class="nav-btn" data-nav="chuong4">Chương IV</button>
+      </nav>
+    </div>
+  </header>
+
+  <main id="appMain">
+    <!-- =========================================================
+         TRANG CHỦ (#home)
+    ========================================================== -->
+    <section id="home" class="page-view is-active" aria-labelledby="heroTitle">
+      <!-- COVER MINH HỌA CHUYỂN ĐỘNG: Núi Hồng Lĩnh • Cánh đồng • Sông Lam • Thuyền • Hoa sen nở & rơi cánh -->
+      <div class="hero-cover">
+        <div class="petal-rain" id="petalRain" aria-hidden="true"></div>
+
+        <!-- Lớp cảnh quan SVG động -->
+        <svg class="hero-scene" viewBox="0 0 1440 760" preserveAspectRatio="xMidYMax slice" aria-hidden="true">
+          <defs>
+            <linearGradient id="skyGrad" x1="0" y1="0" x2="0" y2="1">
+              <stop offset="0%" stop-color="#D0D9AF" />
+              <stop offset="55%" stop-color="#A8C58A" />
+              <stop offset="100%" stop-color="#78965D" />
+            </linearGradient>
+            <linearGradient id="riverGrad" x1="0" y1="0" x2="1" y2="1">
+              <stop offset="0%" stop-color="#6F9460" />
+              <stop offset="50%" stop-color="#5B8052" />
+              <stop offset="100%" stop-color="#486943" />
+            </linearGradient>
+            <linearGradient id="sunGrad" x1="0" y1="0" x2="0" y2="1">
+              <stop offset="0%" stop-color="#F7DF9B" />
+              <stop offset="100%" stop-color="#E8B957" />
+            </linearGradient>
+            <linearGradient id="lotusPink" x1="0" y1="0" x2="0" y2="1">
+              <stop offset="0%" stop-color="#F2C6BE" />
+              <stop offset="100%" stop-color="#D99A91" />
+            </linearGradient>
+          </defs>
+
+          <!-- Trời & Vầng trăng/mặt trời vàng nghệ -->
+          <rect width="1440" height="760" fill="url(#skyGrad)" />
+          <circle cx="720" cy="240" r="145" fill="url(#sunGrad)" opacity="0.88" class="hero-sun" />
+
+          <!-- Mây trôi nhẹ -->
+          <g class="cloud-drift" opacity="0.55" fill="#F6F7EE">
+            <path d="M120 140 Q160 115 210 135 Q250 115 290 140 Q320 145 310 160 L110 160 Q100 148 120 140 Z" />
+            <path d="M1040 120 Q1090 95 1150 118 Q1195 100 1245 125 Q1270 132 1260 146 L1030 146 Z" />
+          </g>
+
+          <!-- Xa xa: Dãy núi Hồng Lĩnh nhiều lớp -->
+          <path d="M0 445 Q160 325 320 390 Q480 285 650 375 Q830 270 1010 365 Q1190 295 1440 395 L1440 500 L0 500 Z" fill="#6D8C56" opacity="0.55" />
+          <path d="M0 475 Q220 370 430 435 Q620 355 810 430 Q1040 345 1250 425 Q1360 395 1440 425 L1440 520 L0 520 Z" fill="#5D7B48" opacity="0.72" />
+
+          <!-- Cánh đồng lúa & Hình bóng người nông dân lao động -->
+          <path d="M0 495 Q360 465 720 495 Q1080 525 1440 485 L1440 565 L0 565 Z" fill="#90B070" />
+          <path d="M0 522 Q400 498 820 524 Q1140 540 1440 512 L1440 572 L0 572 Z" fill="#A8C58A" />
+          <!-- Nông dân đội nón lá trên cánh đồng -->
+          <g fill="#493023" opacity="0.82">
+            <!-- Người 1: cúi cuốc đất -->
+            <path d="M222 496 L236 487 L250 496 Z" />
+            <path d="M233 496 Q240 508 232 522 L226 522 L229 508 L220 516 L216 513 L228 501 Z" />
+            <line x1="214" y1="511" x2="205" y2="525" stroke="#493023" stroke-width="2.5" />
+            <!-- Người 2: cầm thúng -->
+            <path d="M294 490 L308 481 L322 490 Z" />
+            <path d="M304 491 L312 491 L316 521 L301 521 Z" />
+            <ellipse cx="321" cy="507" rx="9" ry="5" fill="#795039" />
+            <!-- Người 3 bên phải -->
+            <path d="M1142 494 L1156 485 L1170 494 Z" />
+            <path d="M1152 495 L1160 495 L1164 522 L1149 522 Z" />
+            <line x1="1162" y1="504" x2="1177" y2="523" stroke="#493023" stroke-width="2.5" />
+          </g>
+
+          <!-- Dòng sông Lam -->
+          <rect x="0" y="555" width="1440" height="205" fill="url(#riverGrad)" />
+          <g class="water-waves" fill="none" stroke="#D0D9AF" stroke-width="2" opacity="0.45">
+            <path d="M40 605 Q110 595 180 605 T320 605 T460 605" />
+            <path d="M560 635 Q640 623 720 635 T880 635 T1040 635" />
+            <path d="M980 592 Q1050 582 1120 592 T1260 592 T1400 592" />
+            <path d="M180 690 Q260 678 340 690 T500 690" />
+            <path d="M840 705 Q920 695 1000 705 T1160 705" />
+          </g>
+
+          <!-- Con thuyền gỗ bồng bềnh trên sông Lam -->
+          <g class="hero-boat" transform="translate(880, 582)">
+            <path d="M0 24 Q85 48 188 20 L166 42 Q88 58 18 40 Z" fill="#493023" />
+            <path d="M22 24 Q88 38 164 21 L156 32 Q88 45 28 32 Z" fill="#795039" />
+            <!-- Mui thuyền -->
+            <path d="M55 24 Q92 -6 130 22 Z" fill="#A87E5A" stroke="#493023" stroke-width="2" />
+            <!-- Người chèo đò đội nón lá -->
+            <path d="M142 6 L154 -3 L166 6 Z" fill="#E8B957" />
+            <path d="M149 7 L158 7 L160 24 L147 24 Z" fill="#493023" />
+            <line x1="158" y1="15" x2="188" y2="54" stroke="#493023" stroke-width="3" stroke-linecap="round" />
+            <!-- Bó sen trên mũi thuyền -->
+            <circle cx="38" cy="18" r="7" fill="#D99A91" />
+            <circle cx="48" cy="16" r="6" fill="#F2C6BE" />
+          </g>
+
+          <!-- Lá sen & Hoa sen nở đung đưa ở tiền cảnh -->
+          <g class="lotus-sway lotus-sway--left" transform="translate(170, 675)">
+            <ellipse cx="0" cy="25" rx="74" ry="20" fill="#527442" />
+            <ellipse cx="86" cy="34" rx="52" ry="15" fill="#668A52" />
+            <path d="M22 25 Q26 -25 22 -65" stroke="#456638" stroke-width="5" fill="none" />
+            <!-- Bông sen nở -->
+            <g class="lotus-bloom" transform="translate(22, -68)">
+              <ellipse cx="-26" cy="6" rx="14" ry="26" transform="rotate(-48 -26 6)" fill="#D99A91" />
+              <ellipse cx="26" cy="6" rx="14" ry="26" transform="rotate(48 26 6)" fill="#D99A91" />
+              <ellipse cx="-14" cy="0" rx="14" ry="30" transform="rotate(-22 -14 0)" fill="url(#lotusPink)" />
+              <ellipse cx="14" cy="0" rx="14" ry="30" transform="rotate(22 14 0)" fill="url(#lotusPink)" />
+              <ellipse cx="0" cy="-4" rx="14" ry="34" fill="#F6D5CE" />
+              <circle cx="0" cy="4" r="9" fill="#E8B957" />
+            </g>
+          </g>
+
+          <g class="lotus-sway lotus-sway--right" transform="translate(1240, 680)">
+            <ellipse cx="0" cy="22" rx="78" ry="21" fill="#527442" />
+            <ellipse cx="-90" cy="32" rx="48" ry="14" fill="#668A52" />
+            <path d="M-10 20 Q-16 -22 -12 -58" stroke="#456638" stroke-width="5" fill="none" />
+            <g class="lotus-bloom" transform="translate(-12, -62)">
+              <ellipse cx="-24" cy="6" rx="13" ry="24" transform="rotate(-45 -24 6)" fill="#D99A91" />
+              <ellipse cx="24" cy="6" rx="13" ry="24" transform="rotate(45 24 6)" fill="#D99A91" />
+              <ellipse cx="-12" cy="0" rx="13" ry="28" transform="rotate(-20 -12 0)" fill="url(#lotusPink)" />
+              <ellipse cx="12" cy="0" rx="13" ry="28" transform="rotate(20 12 0)" fill="url(#lotusPink)" />
+              <ellipse cx="0" cy="-4" rx="13" ry="32" fill="#F6D5CE" />
+              <circle cx="0" cy="4" r="8" fill="#E8B957" />
+            </g>
+            <!-- Búp sen nhỏ -->
+            <path d="M52 18 Q58 -10 56 -32" stroke="#456638" stroke-width="4" fill="none" />
+            <ellipse cx="56" cy="-38" rx="9" ry="18" fill="#D99A91" />
+          </g>
+        </svg>
+
+        <!-- Nội dung giữa Cover -->
+        <div class="hero-content">
+          <p class="hero-kicker">MEGASTORY ĐA PHƯƠNG TIỆN • DI SẢN VĂN HÓA PHI VẬT THỂ UNESCO</p>
+          <h1 id="heroTitle" class="hero-title">VỀ MIỀN VÍ GIẶM GIẬN THƯƠNG</h1>
+          <p class="hero-script">một đời thương câu ví giặm</p>
+          <p class="hero-sapo">
+            Từ bờ bãi ven sông Lam đến những mái nhà nép mình dưới chân núi Hồng, tiếng Ví, Giặm đã len vào đời sống người dân Nghệ Tĩnh tự thuở nào — mộc mạc mà sâu lắng, bền bỉ lưu truyền qua bao thế hệ.
+          </p>
+          <div class="hero-actions">
+            <button type="button" class="btn btn--primary" data-nav="chuong1">Bắt đầu hành trình — Chương I →</button>
+            <a href="#homeOverview" class="btn btn--ghost">Khám phá 4 chương ↓</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Khái quát & 4 thẻ Chương -->
+      <div id="homeOverview" class="container home-overview">
+        <div class="section-intro">
+          <span class="eyebrow">Hành trình 4 chương</span>
+          <h2>Từ lời ru bên cánh võng đến nhịp sống đương đại</h2>
+          <p>
+            Không cần ánh đèn sân khấu hay tiếng nhạc đệm, từng khúc hát Ví, Giặm đã cất lên giữa nhịp chèo thuyền, bên khung cửi đêm khuya, trong những buổi gặp gỡ nơi thôn quê. Chọn một chương bên dưới để lắng nghe, tương tác và cảm nhận trọn vẹn hồn cốt xứ Nghệ Tĩnh.
+          </p>
+        </div>
+
+        <div class="chapter-grid">
+          <article class="chapter-card" data-nav="chuong1" tabindex="0" role="button">
+            <span class="chapter-card__num">Chương I</span>
+            <h3>Cội nguồn dân ca Ví, Giặm: Dấu ấn văn hóa xứ Nghệ Tĩnh</h3>
+            <p>Khám phá nguồn gốc, Timeline lịch sử, Bản đồ 27 không gian diễn xướng, Trang phục 3D và Hộ chiếu Di sản UNESCO.</p>
+            <span class="chapter-card__cta">Khám phá Chương I →</span>
+          </article>
+
+          <article class="chapter-card" data-nav="chuong2" tabindex="0" role="button">
+            <span class="chapter-card__num">Chương II</span>
+            <h3>Thế giới của làn điệu: Đi tìm thanh âm Ví, Giặm</h3>
+            <p>Phân biệt sắc thái Ví & Giặm, thử tài ghép lời bài hát, thưởng thức tranh chuyển động phát nhạc và 6 chặng hát Ví phường vải.</p>
+            <span class="chapter-card__cta">Khám phá Chương II →</span>
+          </article>
+
+          <article class="chapter-card" data-nav="chuong3" tabindex="0" role="button">
+            <span class="chapter-card__num">Chương III</span>
+            <h3>Một đời thương câu Ví, Giặm</h3>
+            <p>Gặp gỡ NSƯT Lưu Thành Vinh và NSƯT Nguyễn Thị Trung Thành — những người giữ lửa từ lời ru ấu thơ đến khát vọng vươn xa.</p>
+            <span class="chapter-card__cta">Khám phá Chương III →</span>
+          </article>
+
+          <article class="chapter-card" data-nav="chuong4" tabindex="0" role="button">
+            <span class="chapter-card__num">Chương IV</span>
+            <h3>Lời tự tình cho ngày hôm nay</h3>
+            <p>Khi câu hát bước lên sân khấu, lan tỏa trên nền tảng số, hòa cùng Rap/EDM qua tương tác “Ba cánh sen” và thế hệ trẻ tiếp nối.</p>
+            <span class="chapter-card__cta">Khám phá Chương IV →</span>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         CHƯƠNG I (#chuong1)
+    ========================================================== -->
+    <section id="chuong1" class="page-view" aria-labelledby="ch1Title">
+      <!-- Header đầu chương: Thuyền chở sen + Tên chương (Display nâu + Birthstone hồng) + Dòng nước chuyển động -->
+      <header class="chapter-hero">
+        <div class="chapter-hero__grid container">
+          <div class="chapter-hero__boat" aria-hidden="true">
+            <svg viewBox="0 0 260 150" class="motif-boat">
+              <g class="float-gentle">
+                <path d="M22 92 Q130 124 238 86 L212 112 Q130 134 44 110 Z" fill="#493023" />
+                <path d="M44 92 Q130 112 214 88 L204 102 Q130 120 54 102 Z" fill="#795039" />
+                <!-- Hoa sen & lá sen trên thuyền -->
+                <ellipse cx="95" cy="84" rx="26" ry="9" fill="#5C804A" />
+                <ellipse cx="160" cy="86" rx="28" ry="10" fill="#78965D" />
+                <g transform="translate(128, 66)">
+                  <ellipse cx="-16" cy="4" rx="8" ry="16" transform="rotate(-38 -16 4)" fill="#D99A91" />
+                  <ellipse cx="16" cy="4" rx="8" ry="16" transform="rotate(38 16 4)" fill="#D99A91" />
+                  <ellipse cx="0" cy="-2" rx="9" ry="20" fill="#F2C6BE" />
+                  <circle cx="0" cy="4" r="5" fill="#E8B957" />
+                </g>
+                <g transform="translate(95, 72) scale(0.75)">
+                  <ellipse cx="-14" cy="4" rx="8" ry="16" transform="rotate(-32 -14 4)" fill="#D99A91" />
+                  <ellipse cx="14" cy="4" rx="8" ry="16" transform="rotate(32 14 4)" fill="#D99A91" />
+                  <ellipse cx="0" cy="-2" rx="9" ry="18" fill="#F2C6BE" />
+                </g>
+              </g>
+            </svg>
+          </div>
+          <div class="chapter-hero__titles">
+            <span class="chapter-badge">CHƯƠNG I</span>
+            <h1 id="ch1Title" class="chapter-title">CỘI NGUỒN DÂN CA VÍ, GIẶM</h1>
+            <p class="chapter-script">Dấu ấn văn hóa xứ Nghệ Tĩnh</p>
+          </div>
+        </div>
+        <!-- Dòng nước sóng vỗ & lá sen trôi -->
+        <div class="chapter-water" aria-hidden="true">
+          <svg viewBox="0 0 1200 70" preserveAspectRatio="none">
+            <path class="wave-line wave-line--1" d="M0 34 Q150 14 300 34 T600 34 T900 34 T1200 34" />
+            <path class="wave-line wave-line--2" d="M0 48 Q150 64 300 48 T600 48 T900 48 T1200 48" />
+          </svg>
+        </div>
+      </header>
+
+      <article class="article-body container">
+        <p class="sapo-box">
+          Từ bờ bãi ven sông Lam đến những mái nhà nép mình dưới chân núi Hồng, tiếng Ví, Giặm đã len vào đời sống người dân Nghệ Tĩnh tự thuở nào. Không cần ánh đèn sân khấu hay tiếng nhạc đệm, từng khúc hát đã cất lên giữa nhịp chèo thuyền, bên khung cửi đêm khuya, trong những buổi gặp gỡ nơi thôn quê. Cứ thế, từ những thanh âm mộc mạc của đời sống, Ví, Giặm trở thành tiếng lòng của một vùng đất, được lưu truyền qua bao thế hệ.
+        </p>
+
+        <!-- Mục 1 -->
+        <h2 class="section-heading">Thanh âm cất lên từ hồn đất, hồn quê</h2>
+
+        <div class="split-cards">
+          <div class="story-card story-card--vi">
+            <span class="pill">Hát Ví</span>
+            <h3>Ví — Mượn lời ca gửi trao tâm tình</h3>
+            <p>Trong dân ca Nghệ Tĩnh, chữ “Ví” thường được lý giải gắn với cách nói ví von, so sánh. Người xưa mượn những hình ảnh quen thuộc trong tự nhiên và đời sống để liên tưởng đến con người, sự vật, từ đó diễn đạt suy nghĩ và tình cảm của mình. Vì vậy, có thể hiểu Ví là cách biểu đạt tâm tư thông qua những lời ví von, liên tưởng giàu ý nghĩa.</p>
+            <p>Từ cách diễn đạt ấy, Ví trở thành một hình thức hát dân gian mang đậm dấu ấn đời sống tinh thần của người Nghệ Tĩnh. Qua câu Ví, con người gửi gắm tình cảm, bày tỏ nỗi niềm, trao gửi lời nhắn nhủ hoặc chia sẻ những suy ngẫm về cuộc sống. Những điều khó nói trực tiếp được chuyển tải một cách ý nhị qua hình ảnh và ngôn từ gần gũi.</p>
+          </div>
+
+          <div class="story-card story-card--giam">
+            <span class="pill pill--gold">Hát Giặm</span>
+            <h3>Giặm — Gửi chuyện đời trong từng nhịp hát</h3>
+            <p>Khác với chữ “Ví” thường được lý giải từ cách nói ví von, tên gọi “Giặm” thường được lý giải từ nghĩa “giặm” thêm, tức là bổ sung, nối tiếp lời ca, qua đó tạo nên những câu hát có tính liên kết và tiếp nối. Tên gọi này phần nào gợi mở cách người xưa sử dụng lời ca để kể lại những câu chuyện, sự việc trong đời sống.</p>
+            <p>Nếu Ví thiên về việc mượn hình ảnh để gửi gắm tâm tình, thì Giặm lại mang đậm tính tự sự, phản ánh những điều mắt thấy, tai nghe và trải nghiệm trong cuộc sống. Qua lời hát, người dân kể về công việc lao động, sinh hoạt gia đình, tình làng nghĩa xóm, gửi gắm suy ngẫm về đạo lý, tình nghĩa và cách ứng xử qua nhiều thế hệ.</p>
+          </div>
+        </div>
+
+        <div class="callout-block">
+          <h3>Khi Ví hòa Giặm, điệu hát thành hồn quê</h3>
+          <p>Ở dân ca Nghệ Tĩnh, Ví và Giặm không tồn tại như hai lối hát tách biệt mà cùng hòa quyện, bổ sung cho nhau trong đời sống văn hóa của cộng đồng. Nếu Ví mượn những hình ảnh thân thuộc để gửi gắm tâm tình, thì Giặm lại kể những câu chuyện đời thường, chuyển tải suy ngẫm và quan niệm sống. Một bên thiên về bộc lộ cảm xúc, một bên nghiêng về tự sự, nhưng cả hai đều bắt nguồn từ vốn sống và tâm hồn của người dân xứ Nghệ Tĩnh.</p>
+          <p>Sự kết hợp ấy tạo nên một diện mạo phong phú cho dân ca Ví, Giặm — không chỉ làm phong phú đời sống tinh thần mà còn lưu giữ tiếng nói, nếp nghĩ và những giá trị văn hóa được cộng đồng bồi đắp qua nhiều thế hệ.</p>
+        </div>
+
+        <!-- Mục 2: INTERACTIVE TIMELINE -->
+        <h2 class="section-heading">Từ điệu hát ruộng đồng đến đỉnh cao nghệ thuật diễn xướng xứ Nghệ - Tĩnh</h2>
+
+        <div class="interactive-panel" id="timelineWidget">
+          <div class="panel-header">
+            <span class="panel-tag">INTERACTIVE • DÒNG THỜI GIAN</span>
+            <h3>Hành trình hình thành & phát triển Dân ca Ví, Giặm</h3>
+            <p>Nhấn vào từng mốc thời gian bên dưới để theo dõi chặng đường của câu hát xứ Nghệ.</p>
+          </div>
+
+          <div class="timeline-track" id="timelineSteps" role="tablist" aria-label="Các mốc lịch sử Ví Giặm"></div>
+          <div class="timeline-detail" id="timelineDetail" role="tabpanel"></div>
+          <div class="timeline-controls">
+            <button type="button" class="btn btn--small" id="timelinePrev">← Mốc trước</button>
+            <button type="button" class="btn btn--small btn--primary" id="timelineNext">Mốc tiếp theo →</button>
+          </div>
+        </div>
+
+        <p>Không được khai sinh từ một sân khấu hay một khuôn mẫu nghệ thuật định sẵn, Ví, Giặm lớn lên cùng đời sống của người dân Nghệ Tĩnh. Những câu hát ban đầu có thể chỉ là lời ứng tác giữa buổi làm đồng, tiếng hát trao nhau bên khung cửi hay đôi câu gửi gắm trên chuyến đò ngang. Nhưng qua những cuộc gặp gỡ, đối đáp và giao duyên, lời ca dần có thêm lớp lang, lề lối; sự góp mặt của các bậc văn nhân, trí thức càng làm phong phú thêm thế giới lời ca, đưa Ví, Giặm vượt khỏi nhu cầu bộc lộ tình cảm thông thường để đạt đến những giá trị nghệ thuật riêng.</p>
+        <p>Theo kết quả kiểm kê năm 2013, Ví, Giặm được thực hành tại <strong>260 làng thuộc Nghệ An và Hà Tĩnh</strong>. Ở mỗi miền quê, câu hát lại mang theo một câu chuyện riêng, góp nhặt nên bức tranh văn hóa đa sắc của vùng đất Nghệ Tĩnh.</p>
+
+        <!-- INTERACTIVE MAP: 27 ĐỊA ĐIỂM NGHỆ AN - HÀ TĨNH -->
+        <div class="interactive-panel" id="mapWidget">
+          <div class="panel-header">
+            <span class="panel-tag">INTERACTIVE • BẢN ĐỒ KHÔNG GIAN DIỄN XƯỚNG</span>
+            <h3>27 miền quê ngân vang câu Ví, điệu Giặm (Nghệ An & Hà Tĩnh)</h3>
+            <p>Lọc theo tỉnh hoặc làn điệu, sau đó nhấn vào từng chấm trên bản đồ hoặc tên địa phương để khám phá.</p>
+          </div>
+
+          <div class="map-filters" id="mapFilters">
+            <button type="button" class="chip is-active" data-filter="all">Tất cả (27)</button>
+            <button type="button" class="chip" data-filter="Nghệ An">Nghệ An (15)</button>
+            <button type="button" class="chip" data-filter="Hà Tĩnh">Hà Tĩnh (12)</button>
+            <button type="button" class="chip" data-filter="phuong-vai">Ví phường vải</button>
+            <button type="button" class="chip" data-filter="giam">Giặm kể, khuyên</button>
+            <button type="button" class="chip" data-filter="dac-sac">Đò đưa / Củi / Nón</button>
+          </div>
+
+          <div class="map-layout">
+            <div class="map-canvas">
+              <!-- Bản đồ minh họa nghệ thuật Nghệ An - Hà Tĩnh -->
+              <svg viewBox="0 0 100 100" class="map-svg" aria-label="Bản đồ vùng Nghệ An và Hà Tĩnh">
+                <!-- Vùng Nghệ An -->
+                <path d="M18 12 L56 10 L68 25 L71 42 L64 49 L40 48 L24 38 L14 25 Z" fill="#A8C58A" stroke="#493023" stroke-width="0.6" opacity="0.85" />
+                <!-- Dòng sông Lam ranh giới -->
+                <path d="M24 38 Q46 46 70 46" fill="none" stroke="#5B8052" stroke-width="1.3" stroke-dasharray="2 1" />
+                <!-- Vùng Hà Tĩnh -->
+                <path d="M34 49 L68 48 L74 63 L84 85 L74 92 L54 83 L42 70 L32 58 Z" fill="#D0D9AF" stroke="#493023" stroke-width="0.6" opacity="0.9" />
+                <!-- Nhãn tỉnh & sông -->
+                <text x="24" y="23" font-size="3.4" font-weight="800" fill="#493023" opacity="0.65">NGHỆ AN</text>
+                <text x="48" y="65" font-size="3.4" font-weight="800" fill="#493023" opacity="0.65">HÀ TĨNH</text>
+                <text x="46" y="45" font-size="2.3" font-style="italic" fill="#493023" opacity="0.7">Sông Lam</text>
+              </svg>
+              <div class="map-pins" id="mapPins"></div>
+            </div>
+
+            <div class="map-sidebar">
+              <div class="map-card" id="mapDetailCard"></div>
+              <div class="map-list" id="mapLocationList" aria-label="Danh sách địa điểm"></div>
+            </div>
+          </div>
+        </div>
+
+        <p>Điều làm nên diện mạo Ví, Giặm không nằm ở một cuộc cách tân hay dấu ấn của một người sáng tạo, mà ở quá trình tích lũy bền bỉ của cả cộng đồng. Mỗi không gian lao động, mỗi cuộc hát, mỗi thế hệ người hát đều góp phần làm giàu thêm làn điệu, lời ca và cách diễn xướng. Đó cũng là hành trình để những thanh âm bình dị từ làng quê trở thành một di sản văn hóa mang bản sắc của cả một vùng đất.</p>
+
+        <!-- Mục 3: SẮC PHỤC & 3D VIEWER -->
+        <h2 class="section-heading">Sắc phục dân ca Nghệ Tĩnh</h2>
+        <p>Không chỉ được lưu truyền qua lời ca, tiếng hát, bản sắc văn hóa Nghệ Tĩnh còn hiện diện trong cách ăn mặc của những người thực hành dân ca Ví, Giặm. Bắt nguồn từ đời sống lao động và sinh hoạt cộng đồng, trang phục của người hát xưa không mang tính lễ phục hay sân khấu chuyên biệt mà chủ yếu là những bộ quần áo quen thuộc trong đời thường.</p>
+        <p>Trong trang phục truyền thống, <strong>nam giới</strong> thường mặc áo ngắn ngũ thân hoặc áo cánh, kết hợp với quần ống rộng, đũng sâu để thuận tiện cho việc đi lại và lao động; bên ngoài thắt thêm dải lưng, trên đầu chít khăn mỏ rìu. Với <strong>phụ nữ</strong>, trang phục thường có nhiều lớp hơn: áo cánh, áo tứ thân mặc ngoài áo yếm, đi cùng váy dài hoặc quần, kết hợp dải thắt lưng, khăn vấn hoặc khăn vuông đội đầu — mềm mại, duyên dáng mà vẫn kín đáo.</p>
+        <p>Về chất liệu và màu sắc, người xưa ưa chuộng vải bông, vải mộc, diềm bâu, vải phin và lụa cùng những gam màu mộc mạc như nâu, đen, trắng ngà, chàm và các sắc trầm, đôi khi điểm xuyết dải vải tươi sáng trong dịp lễ hội.</p>
+
+        <!-- INTERACTIVE 3D / 360 COSTUME VIEWER -->
+        <div class="interactive-panel" id="costumeWidget">
+          <div class="panel-header">
+            <span class="panel-tag">INTERACTIVE • 3D TRANG PHỤC BIỂU DIỄN</span>
+            <h3>Xoay quan sát 360° Sắc phục Dân ca Nghệ Tĩnh</h3>
+            <p>Chọn bộ trang phục và kéo thanh xoay (hoặc xoay tự động) để quan sát nhiều góc nhìn.</p>
+          </div>
+
+          <div class="costume-tabs" id="costumeTabs"></div>
+          <div class="costume-stage" id="costumeStage">
+            <div class="costume-viewer">
+              <div class="costume-turntable" id="costumeTurntable"></div>
+              <div class="costume-controls">
+                <button type="button" class="btn btn--small" data-angle="0">Mặt trước</button>
+                <button type="button" class="btn btn--small" data-angle="90">Góc nghiêng</button>
+                <button type="button" class="btn btn--small" data-angle="180">Mặt sau</button>
+                <button type="button" class="btn btn--small btn--primary" id="costumeAutoSpin">⟳ Tự xoay</button>
+              </div>
+              <label class="angle-slider">
+                <span>Góc xoay: <strong id="costumeAngleLabel">0°</strong></span>
+                <input type="range" id="costumeSlider" min="0" max="360" value="0" />
+              </label>
+            </div>
+            <div class="costume-info" id="costumeInfo"></div>
+          </div>
+          <div id="costume3DCustomSlot"></div>
+        </div>
+
+        <p>Ngày nay, khi Ví, Giặm được đưa lên sân khấu chuyên nghiệp và xuất hiện trong các chương trình giao lưu, liên hoan nghệ thuật, trang phục cũng được phục dựng hoặc cách điệu tinh tế về kiểu dáng, chất liệu, màu sắc nhằm tăng tính thẩm mỹ nhưng vẫn tái hiện trọn vẹn vẻ đẹp bình dị, chân chất của con người xứ Nghệ.</p>
+
+        <!-- Mục 4: FLIPBOOK HỘ CHIẾU DI SẢN -->
+        <h2 class="section-heading">Hồn cốt xứ Nghệ Tĩnh và tấm hộ chiếu di sản</h2>
+
+        <div class="interactive-panel" id="passportWidget">
+          <div class="panel-header">
+            <span class="panel-tag">INTERACTIVE • FLIPBOOK HỘ CHIẾU DI SẢN</span>
+            <h3>Lật trang Hộ chiếu Di sản Dân ca Ví, Giặm</h3>
+            <p>Nhấn nút lật trang (hoặc bấm trực tiếp vào trang sách) để đọc 4 giá trị cốt lõi của di sản.</p>
+          </div>
+
+          <div class="passport-book" id="passportBook">
+            <div class="passport-spread" id="passportSpread"></div>
+          </div>
+
+          <div class="passport-controls">
+            <button type="button" class="btn btn--small" id="passportPrev">← Trang trước</button>
+            <span class="passport-indicator" id="passportIndicator">Bìa (1/5)</span>
+            <button type="button" class="btn btn--small btn--primary" id="passportNext">Lật trang tiếp →</button>
+          </div>
+        </div>
+
+        <!-- UNESCO + Ảnh + Video YouTube -->
+        <figure class="editorial-figure">
+          <img src="assets/images/ch1-unesco.jpg" alt="Dân ca Ví, Giặm Nghệ Tĩnh được UNESCO ghi danh Di sản văn hóa phi vật thể đại diện của nhân loại" loading="lazy" decoding="async" class="zoomable" />
+          <figcaption>Ngày 27/11/2014, tại Paris (Pháp), Dân ca Ví, Giặm Nghệ Tĩnh chính thức được UNESCO ghi danh vào Danh sách Di sản văn hóa phi vật thể đại diện của nhân loại.</figcaption>
+        </figure>
+
+        <p>Ngày 27/11/2014, tại Paris (Pháp), Dân ca Ví, Giặm Nghệ Tĩnh chính thức được UNESCO ghi danh vào Danh sách Di sản văn hóa phi vật thể đại diện của nhân loại. Từ đây, những câu hát vốn gắn bó với bến nước, sân đình, ruộng đồng và nếp sinh hoạt của người dân Nghệ Tĩnh được biết đến rộng rãi hơn trong không gian văn hóa quốc tế.</p>
+        <p>Thế nhưng, sức sống của Ví, Giặm chưa bao giờ chỉ nằm ở một danh hiệu được trao tặng. Giá trị của di sản còn hiện diện trong cách người Nghệ Tĩnh gửi gắm tình cảm qua câu hát, trong tiếng nói và nếp nghĩ được lưu truyền, để mỗi lần cất lên lại gợi nhắc về một miền quê giàu bản sắc.</p>
+
+        <div class="video-slot" data-media-key="ch1UnescoVideo" data-title="Tư liệu: Dân ca Ví, Giặm Nghệ Tĩnh"></div>
+      </article>
+    </section>
+
+    <!-- =========================================================
+         CHƯƠNG II (#chuong2)
+    ========================================================== -->
+    <section id="chuong2" class="page-view" aria-labelledby="ch2Title">
+      <header class="chapter-hero">
+        <div class="chapter-hero__grid container">
+          <div class="chapter-hero__boat" aria-hidden="true">
+            <svg viewBox="0 0 260 150" class="motif-boat">
+              <g class="float-gentle">
+                <path d="M22 92 Q130 124 238 86 L212 112 Q130 134 44 110 Z" fill="#493023" />
+                <path d="M44 92 Q130 112 214 88 L204 102 Q130 120 54 102 Z" fill="#795039" />
+                <ellipse cx="130" cy="84" rx="34" ry="10" fill="#5C804A" />
+                <g transform="translate(130, 64)">
+                  <ellipse cx="-16" cy="4" rx="8" ry="16" transform="rotate(-38 -16 4)" fill="#D99A91" />
+                  <ellipse cx="16" cy="4" rx="8" ry="16" transform="rotate(38 16 4)" fill="#D99A91" />
+                  <ellipse cx="0" cy="-2" rx="9" ry="20" fill="#F2C6BE" />
+                  <circle cx="0" cy="4" r="5" fill="#E8B957" />
+                </g>
+              </g>
+            </svg>
+          </div>
+          <div class="chapter-hero__titles">
+            <span class="chapter-badge">CHƯƠNG II</span>
+            <h1 id="ch2Title" class="chapter-title">THẾ GIỚI CỦA LÀN ĐIỆU</h1>
+            <p class="chapter-script">Đi tìm thanh âm Ví, Giặm</p>
+          </div>
+        </div>
+        <div class="chapter-water" aria-hidden="true">
+          <svg viewBox="0 0 1200 70" preserveAspectRatio="none">
+            <path class="wave-line wave-line--1" d="M0 34 Q150 14 300 34 T600 34 T900 34 T1200 34" />
+            <path class="wave-line wave-line--2" d="M0 48 Q150 64 300 48 T600 48 T900 48 T1200 48" />
+          </svg>
+        </div>
+      </header>
+
+      <article class="article-body container">
+        <!-- Mục 1: INFOGRAPHIC HAI SẮC THÁI - MỘT HỒN QUÊ -->
+        <h2 class="section-heading">Hai sắc thái — Một hồn quê</h2>
+
+        <div class="interactive-panel infographic-panel">
+          <div class="panel-header">
+            <span class="panel-tag">INFOGRAPHIC • PHÂN BIỆT HÁT VÍ & HÁT GIẶM</span>
+            <h3>Bên bổng bên trầm, bên thanh bên sắc</h3>
+          </div>
+
+          <div class="compare-grid">
+            <div class="compare-col compare-col--vi">
+              <div class="compare-col__head">
+                <span class="compare-icon">🌊</span>
+                <h4>HÁT VÍ</h4>
+                <small>Tự do • Trữ tình • Mềm mại</small>
+              </div>
+              <ul class="compare-list">
+                <li><strong>Giai điệu & Nhịp:</strong> Tự do, phóng khoáng, không bó buộc khuôn nhịp cố định; âm vực thường không quá 1 quãng tám.</li>
+                <li><strong>Kỹ thuật:</strong> Ngân nga, luyến láy, co giãn theo tâm trạng, dùng tiếng đệm <em>“chơ người ơi…”, “ơ…”</em>.</li>
+                <li><strong>Lời ca:</strong> Thơ lục bát, song thất lục bát, ca dao, tục ngữ; ứng tác linh hoạt.</li>
+                <li><strong>Sắc thái:</strong> Vui thì cao phấn khởi, nhớ thương thì trầm lắng, giận hờn thì gấp gáp.</li>
+                <li><strong>Làn điệu tiêu biểu:</strong> Ví phường vải, Ví phường cấy, Ví đò đưa, Ví trèo non, Ví phường nón.</li>
+              </ul>
+            </div>
+
+            <div class="compare-col compare-col--giam">
+              <div class="compare-col__head">
+                <span class="compare-icon">🥁</span>
+                <h4>HÁT GIẶM</h4>
+                <small>Rõ nhịp • Tự sự • Khỏe khoắn</small>
+              </div>
+              <ul class="compare-list">
+                <li><strong>Giai điệu & Nhịp:</strong> Tiết tấu rõ ràng, phân định phách mạnh – phách nhẹ; nhịp <strong>3/4</strong> và <strong>6/8</strong> chắc khỏe, dứt khoát.</li>
+                <li><strong>Lối thể hiện:</strong> Hai lối chủ yếu là <em>hát ngâm</em> và <em>hát nói</em> — gần với lời kể, lời trò chuyện.</li>
+                <li><strong>Cấu trúc lời:</strong> Thơ năm chữ hoặc bài vè, chia khổ 5 câu — <strong>câu thứ 5 lặp lại câu thứ 4</strong> (“giặm”).</li>
+                <li><strong>Sắc thái:</strong> Kể chuyện, tâm sự, khuyên răn, phân trần, có khi dí dỏm, châm biếm trào lộng.</li>
+                <li><strong>Làn điệu tiêu biểu:</strong> Giặm kể, Giặm ru, Giặm khuyên, Giặm vè, Giặm Đức Sơn.</li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="compare-fusion">
+            <strong>Sự giao thoa:</strong> Ví và Giặm không tồn tại tách biệt mà cùng song hành trong đời sống diễn xướng. Sự khác biệt giữa bên bổng bên trầm, bên thanh bên sắc đã bổ sung cho nhau, tạo nên “thổ sản” văn hóa mang đậm cốt cách và tâm hồn con người quê hương núi Hồng, sông Lam.
+          </div>
+        </div>
+
+        <p>Trong dân ca Ví, Giặm Nghệ Tĩnh, <strong>hát Ví</strong> mang sắc thái phóng khoáng, giàu chất trữ tình; người hát khéo léo ngân nga, luyến láy để gửi gắm niềm vui, nỗi nhớ, lời thương vào từng câu chữ. Trong khi đó, <strong>hát Giặm</strong> lại tạo dấu ấn bằng nhịp điệu rõ ràng, cấu trúc lời ca ổn định và biên độ biểu đạt rộng — vừa có thể thủ thỉ kể chuyện đời, vừa có thể hào sảng, dí dỏm hay khuyên răn sâu sắc.</p>
+
+        <!-- Mục 2: KHO BÁU ẨN MÌNH TRONG CÂU HÁT + QUIZ GHÉP LỜI -->
+        <h2 class="section-heading">Kho báu ẩn mình trong câu hát</h2>
+
+        <div class="three-cols">
+          <div class="mini-card">
+            <span class="mini-card__num">01</span>
+            <h3>Ba hình thức diễn xướng</h3>
+            <p><strong>Hát lẻ</strong> (hát một mình khi lao động, ru con), <strong>Hát đối</strong> (đối đáp ngẫu hứng nam – nữ) và <strong>Hát cuộc</strong> (hát giao duyên có trình tự chặt chẽ qua 3 chặng: hát dạo/chào/hỏi → hát đố/đối → hát mời/xe kết/tiễn).</p>
+          </div>
+          <div class="mini-card">
+            <span class="mini-card__num">02</span>
+            <h3>Nghệ thuật đối đáp & ứng tác</h3>
+            <p>Người hát phải lắng nghe, nắm bắt ý tứ và nhanh trí ứng biến, kết hợp vốn ca dao tục ngữ với phép ứng xử tinh tế — để lại dấu ấn văn chương qua cuộc đối thơ giữa <em>Nguyễn Huy Quýnh</em> và <em>Nguyễn Du</em>.</p>
+          </div>
+          <div class="mini-card">
+            <span class="mini-card__num">03</span>
+            <h3>Ca từ đậm chất Hồng Lam</h3>
+            <p>Chắt lọc từ thể thơ dân gian kết hợp phương ngữ Nghệ Tĩnh mộc mạc; gửi gắm đạo lý hiếu thảo, thủy chung, tình yêu quê hương và trở thành ký ức tuổi thơ của biết bao thế hệ.</p>
+          </div>
+        </div>
+
+        <!-- INTERACTIVE QUIZ: GHÉP LỜI BÀI HÁT -->
+        <div class="interactive-panel" id="quizWidget">
+          <div class="panel-header">
+            <span class="panel-tag">INTERACTIVE • MINI GAME GHÉP LỜI BÀI HÁT</span>
+            <h3>Thử tài ứng đối cùng câu Ví, điệu Giặm</h3>
+            <p>Chọn mảnh lời đúng để hoàn thành câu hát và khám phá nét tinh tế trong ca từ xứ Nghệ.</p>
+          </div>
+          <div id="quizBody"></div>
+        </div>
+
+        <!-- Mục 3: MUÔN SẮC MUÔN VẺ + 2 TRANH MOTION PHÓNG TO PHÁT NHẠC -->
+        <h2 class="section-heading">Muôn sắc muôn vẻ trong điệu Ví, Giặm</h2>
+        <p>Ở xứ Nghệ Tĩnh, việc nào có điệu ví nấy: người cấy lúa có <em>Ví phường cấy</em>, người chèo đò có <em>Ví đò đưa</em>, người đi rừng có <em>Ví trèo non</em>, đêm quay xa đan nón có <em>Ví phường vải, Ví phường nón</em>. Đặt cạnh Ví, các điệu <em>Giặm kể, Giặm ru, Giặm khuyên, Giặm vè</em> lại mang nhịp, mang lời, mang câu chuyện để kể.</p>
+
+        <div class="interactive-panel">
+          <div class="panel-header">
+            <span class="panel-tag">INTERACTIVE • TRANH CHUYỂN ĐỘNG PHÁT NHẠC</span>
+            <h3>Chạm vào bức tranh để phóng to và lắng nghe làn điệu</h3>
+            <p>Nhấn vào từng bức tranh động bên dưới để mở khung thưởng thức toàn màn hình kèm âm nhạc.</p>
+          </div>
+
+          <div class="motion-paintings">
+            <!-- Tranh 1: Ví đò đưa sông Lam -->
+            <button type="button" class="painting-card" data-painting="viDoDua">
+              <div class="painting-art painting-art--river">
+                <svg viewBox="0 0 420 240" aria-hidden="true">
+                  <rect width="420" height="240" fill="#BBD1A0" />
+                  <circle cx="330" cy="62" r="34" fill="#E8B957" opacity="0.85" />
+                  <path d="M0 145 Q90 82 190 125 Q290 78 420 132 L420 170 L0 170 Z" fill="#78965D" opacity="0.7" />
+                  <rect x="0" y="152" width="420" height="88" fill="#5B8052" />
+                  <g class="float-gentle">
+                    <path d="M120 178 Q210 202 300 174 L280 194 Q210 212 140 192 Z" fill="#493023" />
+                    <path d="M165 178 Q205 148 242 176 Z" fill="#795039" />
+                    <line x1="258" y1="168" x2="288" y2="210" stroke="#E8B957" stroke-width="3" />
+                  </g>
+                  <path class="wave-line wave-line--1" d="M20 214 Q80 206 140 214 T260 214 T380 214" />
+                </svg>
+                <span class="painting-play">▶ Phóng to & Nghe nhạc</span>
+              </div>
+              <div class="painting-meta">
+                <span class="pill">Ví đò đưa • Sông Lam</span>
+                <h4>Tiếng Hát Sông Lam — NSND Thu Hiền</h4>
+                <p>“Ai biết nước sông Lam răng là trong là đục / Nước non là nghĩa là tình ai ơi”</p>
+              </div>
+            </button>
+
+            <!-- Tranh 2: Giặm Đức Sơn & Ví phường vải -->
+            <button type="button" class="painting-card" data-painting="giamDucSon">
+              <div class="painting-art painting-art--spring">
+                <svg viewBox="0 0 420 240" aria-hidden="true">
+                  <rect width="420" height="240" fill="#D0D9AF" />
+                  <circle cx="105" cy="70" r="42" fill="#D99A91" opacity="0.5" />
+                  <path d="M0 175 Q140 130 280 165 Q360 182 420 155 L420 240 L0 240 Z" fill="#78965D" />
+                  <!-- Vòng xa quay sợi & nhịp phách -->
+                  <g class="spin-slow" style="transform-origin: 210px 128px;">
+                    <circle cx="210" cy="128" r="52" fill="none" stroke="#795039" stroke-width="4" stroke-dasharray="10 6" />
+                    <line x1="210" y1="76" x2="210" y2="180" stroke="#795039" stroke-width="2" />
+                    <line x1="158" y1="128" x2="262" y2="128" stroke="#795039" stroke-width="2" />
+                  </g>
+                  <circle cx="210" cy="128" r="11" fill="#E8B957" />
+                  <!-- Nốt nhạc lơ lửng -->
+                  <text x="295" y="95" font-size="26" fill="#493023" class="float-gentle">♪</text>
+                  <text x="95" y="135" font-size="22" fill="#795039" class="float-gentle">♫</text>
+                </svg>
+                <span class="painting-play">▶ Phóng to & Nghe nhạc</span>
+              </div>
+              <div class="painting-meta">
+                <span class="pill pill--gold">Ví phường vải (0:00–1:12) • Giặm Đức Sơn (1:12+)</span>
+                <h4>Gửi anh câu ví ngày xuân — Hà Quỳnh Như ft NSND Hồng Lựu</h4>
+                <p>Lắng nghe sự chuyển nhịp tinh tế từ Ví phường vải sang Giặm Đức Sơn nhịp 3/4 – 6/8.</p>
+              </div>
+            </button>
+          </div>
+        </div>
+
+        <!-- Mục 4: VÍ PHƯỜNG VẢI & MÔ PHỎNG 6 CHẶNG HÁT -->
+        <h3 class="sub-heading">Ví phường vải: Quay xa, kéo sợi rồi cất tiếng hát</h3>
+        <p>Phường vải là nhóm người sống bằng nghề xe sợi, dệt vải. Từ cây bông đến tấm vải phải đi qua cả một chặng đường dài: cung cán bông, xe con cúi, kéo sợi, đạp vải, đập vải, rồi mới đến lượt khung dệt. Tiếng hát nổi lên ở khâu kéo sợi, khi mọi người quây quần quanh chiếc xa quay trong những buổi tối. Điệu hát này rộn ràng ở Hà Tĩnh (Nghi Xuân, Đức Thọ, Trường Lưu, Nghèn, Cẩm Xuyên) và Nghệ An (Nam Đàn, Diễn Châu, Đô Lương, Thanh Chương, Quỳnh Lưu).</p>
+
+        <!-- INTERACTIVE STORYBOARD: 6 CHẶNG HÁT VÍ PHƯỜNG VẢI -->
+        <div class="interactive-panel" id="phuongVaiWidget">
+          <div class="panel-header">
+            <span class="panel-tag">VIDEO GRAPHIC TƯƠNG TÁC • 6 CHẶNG HÁT PHƯỜNG VẢI</span>
+            <h3>Tái hiện một đêm hát Ví phường vải Trường Lưu</h3>
+            <p>Bấm “Phát hành trình” để xem tự động hoặc chọn từng chặng để theo dõi diễn biến cuộc hát.</p>
+          </div>
+
+          <div class="stage-stepper" id="stageStepper"></div>
+          <div class="stage-screen" id="stageScreen"></div>
+          <div class="stage-actions">
+            <button type="button" class="btn btn--small" id="stagePrev">← Chặng trước</button>
+            <button type="button" class="btn btn--small btn--primary" id="stageAutoPlay">▶ Phát tự động 6 chặng</button>
+            <button type="button" class="btn btn--small" id="stageNext">Chặng sau →</button>
+          </div>
+        </div>
+
+        <blockquote class="poem-box">
+          <p class="poem-box__label">Trích “Thác lời người con gái phường vải” — Danh sĩ Nguyễn Huy Quýnh</p>
+          <p>
+            Tảng mai Hầu trở ra về<br />
+            Hồn tương tư vẫn còn mê giấc nồng.<br />
+            Cơi trầu chưa kịp tạ lòng,<br />
+            Tỉnh ra đã cách non sông mấy vời.<br />
+            Trời làm chi cực bấy trời<br />
+            Cơi trầu này để còn mời được ai?<br />
+            Tím gan đổ hắt ra ngoài,<br />
+            Trông theo truông Hống, đò Cài thấy đâu.<br />
+            Khi lên, đổ rối cho nhau,<br />
+            Khi về, trút một gánh sầu về ngay.
+          </p>
+        </blockquote>
+
+        <div class="video-slot" data-media-key="ch2SongPhuongVai" data-title="Phường Vải Trường Lưu | Dân ca Nghệ Tĩnh"></div>
+      </article>
+    </section>
+
+    <!-- =========================================================
+         CHƯƠNG III (#chuong3)
+    ========================================================== -->
+    <section id="chuong3" class="page-view" aria-labelledby="ch3Title">
+      <header class="chapter-hero">
+        <div class="chapter-hero__grid container">
+          <div class="chapter-hero__boat" aria-hidden="true">
+            <svg viewBox="0 0 260 150" class="motif-boat">
+              <g class="float-gentle">
+                <path d="M22 92 Q130 124 238 86 L212 112 Q130 134 44 110 Z" fill="#493023" />
+                <path d="M44 92 Q130 112 214 88 L204 102 Q130 120 54 102 Z" fill="#795039" />
+                <ellipse cx="130" cy="84" rx="34" ry="10" fill="#5C804A" />
+                <g transform="translate(130, 64)">
+                  <ellipse cx="-16" cy="4" rx="8" ry="16" transform="rotate(-38 -16 4)" fill="#D99A91" />
+                  <ellipse cx="16" cy="4" rx="8" ry="16" transform="rotate(38 16 4)" fill="#D99A91" />
+                  <ellipse cx="0" cy="-2" rx="9" ry="20" fill="#F2C6BE" />
+                  <circle cx="0" cy="4" r="5" fill="#E8B957" />
+                </g>
+              </g>
+            </svg>
+          </div>
+          <div class="chapter-hero__titles">
+            <span class="chapter-badge">CHƯƠNG III</span>
+            <h1 id="ch3Title" class="chapter-title">MỘT ĐỜI THƯƠNG CÂU VÍ, GIẶM</h1>
+            <p class="chapter-script">Những người giữ lửa di sản</p>
+          </div>
+        </div>
+        <div class="chapter-water" aria-hidden="true">
+          <svg viewBox="0 0 1200 70" preserveAspectRatio="none">
+            <path class="wave-line wave-line--1" d="M0 34 Q150 14 300 34 T600 34 T900 34 T1200 34" />
+            <path class="wave-line wave-line--2" d="M0 48 Q150 64 300 48 T600 48 T900 48 T1200 48" />
+          </svg>
+        </div>
+      </header>
+
+      <article class="article-body container">
+        <!-- Phần 1 -->
+        <h2 class="section-heading">1. Từ lời ru thành tình yêu</h2>
+        <p>Mỗi làn điệu Ví, Giặm được lưu truyền qua năm tháng đều mang theo tình yêu và dấu ấn của những con người đã cất lên, gìn giữ nó. Đó là những nghệ nhân dành cả cuộc đời cho dân ca, những nghệ sĩ miệt mài trên sân khấu và những người luôn dành tình cảm đặc biệt cho làn điệu quê hương. Với mỗi người, tình yêu ấy có thể bắt đầu từ những điều bình dị như lời ru của bà, của mẹ hay những câu hát vang lên trong lao động.</p>
+
+        <div class="photo-grid photo-grid--2">
+          <figure class="editorial-figure">
+            <img src="assets/images/ch3-loiru-1.jpg" alt="Lời ru của bà, của mẹ xứ Nghệ bên cánh võng" loading="lazy" decoding="async" class="zoomable" />
+          </figure>
+          <figure class="editorial-figure">
+            <img src="assets/images/ch3-loiru-2.jpg" alt="Không gian sinh hoạt đời thường gắn với câu hát dân ca" loading="lazy" decoding="async" class="zoomable" />
+          </figure>
+        </div>
+        <p class="grid-caption">Tiếng hát ru ngân nga bên cánh võng đưa trẻ thơ vào giấc ngủ, đồng thời lưu giữ những âm điệu dân ca thân thuộc trong đời sống người dân xứ Nghệ.</p>
+
+        <p>Đối với <strong>Nghệ sĩ ưu tú Lưu Thành Vinh</strong>, cơ duyên đến với Ví, Giặm cũng bắt đầu từ những lời ru như thế. Ông nhớ về hình ảnh những người mẹ, người bà xứ Nghệ thường gửi gắm tình yêu thương qua chính các làn điệu dân ca. Những âm điệu ấy theo ông từ thuở nhỏ, dần hun đúc nên tình yêu và sự gắn bó với di sản.</p>
+
+        <div class="quote-feature">
+          <img src="assets/images/ch3-nsut-vinh-1.jpg" alt="NSƯT Lưu Thành Vinh" loading="lazy" decoding="async" class="zoomable" />
+          <div class="quote-feature__text">
+            <span class="quote-mark">“</span>
+            <blockquote>Những người bà, người mẹ ở xứ Nghệ khi cất lên lời ru con, thì người ta ru bằng chính làn điệu dân ca Ví, Giặm.</blockquote>
+            <cite>— NSƯT Lưu Thành Vinh</cite>
+          </div>
+        </div>
+
+        <p>Theo Nghệ sĩ ưu tú Lưu Thành Vinh, <strong>Ví, Giặm bắt nguồn từ đời sống lao động sản xuất và sinh hoạt của người dân</strong>. Những câu hát được hình thành từ nhu cầu bày tỏ tâm tư, tình cảm, phản ánh những điều gần gũi trong cuộc sống. Ca từ có thể mộc mạc, giản dị nhưng lại cô đọng, dễ nhớ, dễ hiểu và dễ đi vào lòng người.</p>
+
+        <!-- Video phỏng vấn chú Vinh (Slot dễ thay link) -->
+        <div class="video-slot" data-media-key="ch3VideoChuVinh" data-poster="assets/images/ch3-nsut-vinh-2.jpg" data-title="Video phỏng vấn NSƯT Lưu Thành Vinh" data-desc="Chia sẻ về dân ca Ví, Giặm bắt nguồn từ đời sống lao động sản xuất và sinh hoạt mộc mạc, gần gũi của người dân xứ Nghệ."></div>
+
+        <p>Chính sự gần gũi ấy đã giúp Ví, Giặm trở thành một phần trong đời sống tinh thần của người dân Nghệ An - Hà Tĩnh. Với những người đã dành nhiều năm gắn bó, Ví, Giặm không đơn thuần là loại hình nghệ thuật để biểu diễn, mà còn là nơi lưu giữ ký ức gia đình và tình yêu quê hương.</p>
+
+        <!-- Phần 2 -->
+        <h2 class="section-heading">2. Trao lời ca, gửi tình quê</h2>
+        <p>Để Ví, Giặm tiếp tục hiện diện trong đời sống, tình yêu dành cho di sản cần được trao truyền qua các thế hệ. Việc trao truyền không chỉ dừng lại ở hướng dẫn cách hát hay ghi nhớ lời ca, mà còn giúp người học hiểu hơn về nội dung, cách thể hiện và những giá trị văn hóa, tình cảm được gửi gắm trong từng làn điệu.</p>
+
+        <figure class="editorial-figure">
+          <img src="assets/images/ch3-traotruyen-1.jpg" alt="Trao truyền tình yêu quê hương và dân ca đến thế hệ trẻ" loading="lazy" decoding="async" class="zoomable" />
+          <figcaption>Từ những câu chuyện, lời ca mộc mạc trong đời sống thường ngày, tình yêu quê hương và dân ca được nuôi dưỡng, trao truyền đến thế hệ trẻ.</figcaption>
+        </figure>
+
+        <p>Một trong những đối tượng cần được quan tâm khi đưa dân ca đến gần hơn với cộng đồng là các em nhỏ. Đây là lứa tuổi đang hình thành nhận thức và tình cảm, vì vậy những trải nghiệm đầu tiên với các làn điệu quê hương có thể góp phần nuôi dưỡng sự yêu thích đối với văn hóa truyền thống một cách tự nhiên, gần gũi.</p>
+
+        <div class="photo-grid photo-grid--3">
+          <figure class="editorial-figure"><img src="assets/images/ch3-treem-1.jpg" alt="Các em nhỏ tìm hiểu dân ca Ví, Giặm" loading="lazy" decoding="async" class="zoomable" /></figure>
+          <figure class="editorial-figure"><img src="assets/images/ch3-treem-2.jpg" alt="Giao lưu truyền dạy dân ca cho thiếu nhi" loading="lazy" decoding="async" class="zoomable" /></figure>
+          <figure class="editorial-figure"><img src="assets/images/ch3-treem-3.jpg" alt="Các em nhỏ hào hứng với làn điệu quê hương" loading="lazy" decoding="async" class="zoomable" /></figure>
+        </div>
+        <p class="grid-caption">Những trải nghiệm lắng nghe và tự mình cất lên câu hát giúp các em nhỏ cảm nhận di sản Ví, Giặm một cách tự nhiên, gần gũi.</p>
+
+        <p><strong>Nghệ sĩ ưu tú Nguyễn Thị Trung Thành</strong> là người dành nhiều sự quan tâm đến việc giới thiệu dân ca cho trẻ em. Theo bà, việc để các em tiếp xúc với những bài hát quê hương không chỉ giúp trẻ làm quen với âm điệu truyền thống mà còn góp phần bồi đắp những tình cảm tốt đẹp.</p>
+
+        <div class="quote-feature quote-feature--reverse">
+          <img src="assets/images/ch3-co-thanh-emnho.jpg" alt="NSƯT Nguyễn Thị Trung Thành cùng em nhỏ" loading="lazy" decoding="async" class="zoomable" />
+          <div class="quote-feature__text">
+            <span class="quote-mark">“</span>
+            <blockquote>Chính những câu hát dân ca đã gieo vào trong tâm hồn trẻ những cái hay, cái đẹp.</blockquote>
+            <cite>— NSƯT Nguyễn Thị Trung Thành</cite>
+          </div>
+        </div>
+
+        <p>Bằng những cách làm khác nhau, các nghệ sĩ đang trở thành cầu nối giữa những thế hệ đã gìn giữ Ví, Giặm và những người sẽ tiếp tục đón nhận di sản trong tương lai. Câu hát được trao đi không chỉ là một làn điệu dân ca, mà còn là tình yêu quê hương và những giá trị văn hóa được gửi gắm qua từng lời ca, tiếng hát.</p>
+
+        <!-- Video cô Thành hát cho em bé nghe -->
+        <div class="video-slot" data-media-key="ch3VideoCoThanh" data-poster="assets/images/ch3-co-thanh-video.jpg" data-title="Video: NSƯT Nguyễn Thị Trung Thành hát cho em bé nghe" data-desc="Trích đoạn ấm áp từ câu hỏi: “Con có muốn cô hát cho con nghe không?”"></div>
+
+        <!-- Phần 3 -->
+        <h2 class="section-heading">3. Khát vọng đưa Ví, Giặm vươn xa</h2>
+        <p>Sau nhiều năm gắn bó với dân ca, những nghệ nhân, nghệ sĩ không chỉ mong muốn gìn giữ những giá trị đã được trao truyền mà còn kỳ vọng Ví, Giặm tiếp tục phát triển và lan tỏa rộng rãi hơn. Với họ, bảo tồn không có nghĩa là giữ di sản trong một không gian khép kín, mà quan trọng hơn là làm sao để những làn điệu quê hương vẫn có sức sống trong đời sống văn hóa hôm nay.</p>
+
+        <h3 class="gallery-label">Bộ ảnh 1 • Hành trình gìn giữ & tỏa sáng trên sân khấu</h3>
+        <div class="photo-grid photo-grid--3">
+          <figure class="editorial-figure"><img src="assets/images/ch3-boanh1-1.jpg" alt="Biểu diễn dân ca Ví, Giặm 1" loading="lazy" decoding="async" class="zoomable" /></figure>
+          <figure class="editorial-figure"><img src="assets/images/ch3-boanh1-2.jpg" alt="Biểu diễn dân ca Ví, Giặm 2" loading="lazy" decoding="async" class="zoomable" /></figure>
+          <figure class="editorial-figure"><img src="assets/images/ch3-boanh1-3.jpg" alt="Biểu diễn dân ca Ví, Giặm 3" loading="lazy" decoding="async" class="zoomable" /></figure>
+        </div>
+
+        <h3 class="gallery-label">Bộ ảnh 2 • Tâm huyết của những người giữ lửa</h3>
+        <div class="photo-grid photo-grid--2">
+          <figure class="editorial-figure"><img src="assets/images/ch3-boanh2-1.jpg" alt="Nghệ sĩ gìn giữ dân ca 1" loading="lazy" decoding="async" class="zoomable" /></figure>
+          <figure class="editorial-figure"><img src="assets/images/ch3-boanh2-2.jpg" alt="Nghệ sĩ gìn giữ dân ca 2" loading="lazy" decoding="async" class="zoomable" /></figure>
+          <figure class="editorial-figure"><img src="assets/images/ch3-boanh2-3.jpg" alt="Nghệ sĩ gìn giữ dân ca 3" loading="lazy" decoding="async" class="zoomable" /></figure>
+          <figure class="editorial-figure"><img src="assets/images/ch3-boanh2-4.jpg" alt="Nghệ sĩ gìn giữ dân ca 4" loading="lazy" decoding="async" class="zoomable" /></figure>
+        </div>
+
+        <div class="quote-feature">
+          <img src="assets/images/ch3-nsut-vinh-2.jpg" alt="NSƯT Lưu Thành Vinh chia sẻ tâm huyết" loading="lazy" decoding="async" class="zoomable" />
+          <div class="quote-feature__text">
+            <span class="quote-mark">“</span>
+            <blockquote>Tôi cảm thấy rằng dân ca Ví Giặm như là một mạch máu luôn chảy trong bản thân mình. Và tôi nghĩ rằng nếu còn làm được, tôi còn hát được thì tôi sẽ còn hát dân ca Ví Giặm cho đến hơi thở cuối cùng.</blockquote>
+            <cite>— NSƯT Lưu Thành Vinh</cite>
+          </div>
+        </div>
+
+        <p>Từ lời ru của bà, của mẹ đến những câu hát vang lên trên sân khấu, hành trình của Ví, Giặm vẫn đang được tiếp nối bởi những con người dành trọn tình yêu và tâm huyết cho di sản. Khi tình yêu ấy tiếp tục được trao đi, Ví, Giặm sẽ không chỉ là ký ức của một vùng đất, mà còn là một phần sống động trong đời sống văn hóa của người dân xứ Nghệ Tĩnh hôm nay và mai sau.</p>
+      </article>
+    </section>
+
+    <!-- =========================================================
+         CHƯƠNG IV (#chuong4)
+    ========================================================== -->
+    <section id="chuong4" class="page-view" aria-labelledby="ch4Title">
+      <header class="chapter-hero">
+        <div class="chapter-hero__grid container">
+          <div class="chapter-hero__boat" aria-hidden="true">
+            <svg viewBox="0 0 260 150" class="motif-boat">
+              <g class="float-gentle">
+                <path d="M22 92 Q130 124 238 86 L212 112 Q130 134 44 110 Z" fill="#493023" />
+                <path d="M44 92 Q130 112 214 88 L204 102 Q130 120 54 102 Z" fill="#795039" />
+                <ellipse cx="130" cy="84" rx="34" ry="10" fill="#5C804A" />
+                <g transform="translate(130, 64)">
+                  <ellipse cx="-16" cy="4" rx="8" ry="16" transform="rotate(-38 -16 4)" fill="#D99A91" />
+                  <ellipse cx="16" cy="4" rx="8" ry="16" transform="rotate(38 16 4)" fill="#D99A91" />
+                  <ellipse cx="0" cy="-2" rx="9" ry="20" fill="#F2C6BE" />
+                  <circle cx="0" cy="4" r="5" fill="#E8B957" />
+                </g>
+              </g>
+            </svg>
+          </div>
+          <div class="chapter-hero__titles">
+            <span class="chapter-badge">CHƯƠNG IV</span>
+            <h1 id="ch4Title" class="chapter-title">LỜI TỰ TÌNH CHO NGÀY HÔM NAY</h1>
+            <p class="chapter-script">Giữ mạch nguồn, nối dài câu hát</p>
+          </div>
+        </div>
+        <div class="chapter-water" aria-hidden="true">
+          <svg viewBox="0 0 1200 70" preserveAspectRatio="none">
+            <path class="wave-line wave-line--1" d="M0 34 Q150 14 300 34 T600 34 T900 34 T1200 34" />
+            <path class="wave-line wave-line--2" d="M0 48 Q150 64 300 48 T600 48 T900 48 T1200 48" />
+          </svg>
+        </div>
+      </header>
+
+      <article class="article-body container">
+        <!-- Mục 1 -->
+        <h2 class="section-heading">Khi câu hát bước ra khỏi không gian truyền thống</h2>
+        <p>Có một thời, muốn nghe Ví, Giặm, người ta không cần tìm đến sân khấu hay một chương trình biểu diễn được tổ chức sẵn. Câu hát có thể cất lên giữa đồng ruộng, trên dòng sông, trong những buổi làm nón, dệt vải hay khi người mẹ ru con vào giấc ngủ. Người hát và người nghe cũng chính là những người trong cộng đồng, cùng chia sẻ công việc, câu chuyện và tình cảm thường ngày.</p>
+
+        <div class="photo-grid photo-grid--4">
+          <figure class="editorial-figure"><img src="assets/images/ch4-truyenthong-1.jpg" alt="Không gian diễn xướng truyền thống 1" loading="lazy" decoding="async" class="zoomable" /></figure>
+          <figure class="editorial-figure"><img src="assets/images/ch4-truyenthong-2.jpg" alt="Không gian diễn xướng truyền thống 2" loading="lazy" decoding="async" class="zoomable" /></figure>
+          <figure class="editorial-figure"><img src="assets/images/ch4-truyenthong-3.jpg" alt="Không gian diễn xướng truyền thống 3" loading="lazy" decoding="async" class="zoomable" /></figure>
+          <figure class="editorial-figure"><img src="assets/images/ch4-truyenthong-4.jpg" alt="Không gian diễn xướng truyền thống 4" loading="lazy" decoding="async" class="zoomable" /></figure>
+        </div>
+        <p class="grid-caption">Lời Giặm, câu Ví bắt nguồn từ nhịp sống sinh hoạt thường ngày của người dân như Ví phường vải, Ví phường nón, Ví đò đưa...</p>
+
+        <p>Cùng với những biến đổi của đời sống kinh tế - xã hội, sản xuất cơ giới hóa và nghề thủ công thu hẹp khiến không gian diễn xướng nguyên gốc thay đổi. Từ những không gian sinh hoạt quen thuộc, Ví, Giặm dần hiện diện nhiều hơn tại nhà văn hóa, câu lạc bộ, liên hoan nghệ thuật và sân khấu biểu diễn kể từ Liên hoan Dân ca Ví, Giặm xứ Nghệ lần thứ nhất năm 2012.</p>
+
+        <div class="photo-grid photo-grid--2">
+          <figure class="editorial-figure"><img src="assets/images/ch4-sankhau-1.jpg" alt="Sân khấu biểu diễn Ví, Giặm hiện đại 1" loading="lazy" decoding="async" class="zoomable" /></figure>
+          <figure class="editorial-figure"><img src="assets/images/ch4-sankhau-2.jpg" alt="Sân khấu biểu diễn Ví, Giặm hiện đại 2" loading="lazy" decoding="async" class="zoomable" /></figure>
+          <figure class="editorial-figure"><img src="assets/images/ch4-sankhau-3.jpg" alt="Sân khấu biểu diễn Ví, Giặm hiện đại 3" loading="lazy" decoding="async" class="zoomable" /></figure>
+          <figure class="editorial-figure"><img src="assets/images/ch4-sankhau-4.jpg" alt="Sân khấu biểu diễn Ví, Giặm hiện đại 4" loading="lazy" decoding="async" class="zoomable" /></figure>
+        </div>
+        <p class="grid-caption">Không gian diễn xướng dân ca Ví, Giặm ngày nay được tổ chức với sự hỗ trợ của sân khấu, âm thanh, ánh sáng và các yếu tố dàn dựng.</p>
+
+        <div class="video-slot" data-media-key="ch4VideoSanKhau" data-poster="assets/images/ch4-sankhau-1.jpg" data-title="Video: Diễn xướng Dân ca Ví, Giặm trên sân khấu hiện đại" data-desc="Không gian sân khấu mở rộng khả năng tiếp cận nhưng vẫn giữ trọn tinh thần mộc mạc, gần gũi của dân ca xứ Hồng Lam."></div>
+
+        <div class="quote-feature">
+          <img src="assets/images/ch4-nsnd-hongluu.jpg" alt="NSND Trịnh Hồng Lựu" loading="lazy" decoding="async" class="zoomable" />
+          <div class="quote-feature__text">
+            <span class="quote-mark">“</span>
+            <blockquote>Việc xây dựng, phục hồi không gian diễn xướng nhằm tạo môi trường cho di sản có thể tồn tại và phát triển một cách tự nhiên.</blockquote>
+            <cite>— NSND Trịnh Hồng Lựu</cite>
+          </div>
+        </div>
+
+        <!-- Mục 2: VÍ, GIẶM TRONG NHỊP SỐNG ĐƯƠNG ĐẠI + INTERACTIVE BA CÁNH SEN -->
+        <h2 class="section-heading">Ví, Giặm trong nhịp sống đương đại</h2>
+        <p>Từ chuyên mục “Dạy hát dân ca” của Đài Phát thanh và Truyền hình Nghệ An năm 1996 đến YouTube, Facebook, TikTok ngày nay, truyền thông đang mở ra những con đường mới đưa Ví, Giặm vượt ra ngoài giới hạn địa lý. <strong>Nghệ nhân dân gian Trần Văn Sang</strong> đã xây dựng kênh YouTube Văn Sang đạt hơn <strong>70.000 người theo dõi</strong> và kênh TikTok hơn <strong>10.800 lượt theo dõi</strong>, đưa hàng trăm tiết mục và bài hướng dẫn đến với người trẻ và người con xứ Nghệ xa quê.</p>
+
+        <figure class="editorial-figure">
+          <img src="assets/images/ch4-tranvansang.jpg" alt="Nghệ nhân dân gian Trần Văn Sang trên nền tảng số" loading="lazy" decoding="async" class="zoomable" />
+          <figcaption>Các nền tảng YouTube và TikTok trở thành cầu nối giúp nghệ nhân Trần Văn Sang lan tỏa dân ca Ví, Giặm đến đông đảo công chúng.</figcaption>
+        </figure>
+
+        <!-- INTERACTIVE: BA CÁNH SEN -->
+        <div class="interactive-panel lotus-panel" id="lotusWidget">
+          <div class="panel-header">
+            <span class="panel-tag">INTERACTIVE • BA CÁNH SEN ĐƯƠNG ĐẠI</span>
+            <h3>Chạm vào nhụy sen & ba cánh sen để lắng nghe sự chuyển mình</h3>
+            <p>Nhụy sen vàng ở giữa là câu hát truyền thống; 3 cánh sen hồng là 3 sắc thái đương đại — bấm từng vùng để cánh sen nở nhẹ, gợn sóng mặt hồ và phát âm thanh.</p>
+          </div>
+
+          <div class="lotus-layout">
+            <div class="lotus-pond" id="lotusPond">
+              <div class="pond-ripple" id="pondRipple" aria-hidden="true"></div>
+              <svg viewBox="0 0 360 360" class="lotus-svg" role="group" aria-label="Bông sen tương tác gồm nhụy sen và 3 cánh sen">
+                <!-- Lá sen nền -->
+                <circle cx="180" cy="186" r="142" fill="#5D7F4A" opacity="0.92" />
+                <path d="M180 186 L295 270" stroke="#78965D" stroke-width="4" />
+                <circle cx="180" cy="186" r="134" fill="none" stroke="#A8C58A" stroke-width="1.5" stroke-dasharray="6 6" opacity="0.55" />
+
+                <!-- Cánh sen trang trí lớp ngoài -->
+                <g opacity="0.55" fill="#C9877F">
+                  <ellipse cx="180" cy="76" rx="34" ry="62" />
+                  <ellipse cx="92" cy="222" rx="34" ry="62" transform="rotate(-120 92 222)" />
+                  <ellipse cx="268" cy="222" rx="34" ry="62" transform="rotate(120 268 222)" />
+                </g>
+
+                <!-- Cánh sen 1 (Trên): Nền tảng số -->
+                <g class="lotus-zone" data-lotus="petal1" tabindex="0" role="button" aria-label="Cánh sen 1: Trên nền tảng số">
+                  <path class="petal-shape" d="M180 170 C134 128 138 66 180 34 C222 66 226 128 180 170 Z" />
+                  <text x="180" y="92" class="petal-label">Cánh 1</text>
+                  <text x="180" y="109" class="petal-sub">Nền tảng số</text>
+                </g>
+
+                <!-- Cánh sen 2 (Trái dưới): Tương tư nàng Ví, Giặm -->
+                <g class="lotus-zone" data-lotus="petal2" tabindex="0" role="button" aria-label="Cánh sen 2: Tương tư nàng Ví, Giặm">
+                  <path class="petal-shape" d="M174 186 C118 172 68 206 58 258 C108 272 162 246 174 186 Z" />
+                  <text x="115" y="220" class="petal-label">Cánh 2</text>
+                  <text x="115" y="236" class="petal-sub">Tương tư</text>
+                </g>
+
+                <!-- Cánh sen 3 (Phải dưới): Giận mà thương -->
+                <g class="lotus-zone" data-lotus="petal3" tabindex="0" role="button" aria-label="Cánh sen 3: Giận mà thương">
+                  <path class="petal-shape" d="M186 186 C242 172 292 206 302 258 C252 272 198 246 186 186 Z" />
+                  <text x="245" y="220" class="petal-label">Cánh 3</text>
+                  <text x="245" y="236" class="petal-sub">Giận mà thương</text>
+                </g>
+
+                <!-- Nhụy sen vàng ở giữa: Câu hát truyền thống -->
+                <g class="lotus-zone lotus-zone--center is-selected" data-lotus="center" tabindex="0" role="button" aria-label="Nhụy sen: Câu hát truyền thống">
+                  <circle cx="180" cy="180" r="44" class="center-shape" />
+                  <text x="180" y="176" class="center-label">NHỤY SEN</text>
+                  <text x="180" y="193" class="center-sub">Truyền thống</text>
+                </g>
+              </svg>
+            </div>
+
+            <div class="lotus-info" id="lotusInfo"></div>
+          </div>
+        </div>
+
+        <p>Một ví dụ nổi bật cho làn gió mới là MV <strong>“Tương tư nàng Ví, Giặm”</strong> của ca sĩ Lô Thế Anh (ra mắt tháng 3/2025), khai thác chất liệu Ví phường vải trên cung điệu Ví giận thương kết hợp Rap và EDM.</p>
+        <div class="photo-grid photo-grid--3">
+          <figure class="editorial-figure"><img src="assets/images/ch4-lotheanh-1.jpg" alt="Ca sĩ Lô Thế Anh tại buổi ra mắt MV Tương tư nàng Ví Giặm 1" loading="lazy" decoding="async" class="zoomable" /></figure>
+          <figure class="editorial-figure"><img src="assets/images/ch4-lotheanh-2.jpg" alt="Ca sĩ Lô Thế Anh biểu diễn MV Tương tư nàng Ví Giặm 2" loading="lazy" decoding="async" class="zoomable" /></figure>
+          <figure class="editorial-figure"><img src="assets/images/ch4-lotheanh-3.jpg" alt="MV Tương tư nàng Ví Giặm 3" loading="lazy" decoding="async" class="zoomable" /></figure>
+        </div>
+        <p class="grid-caption">Ca sĩ Lô Thế Anh biểu diễn tại buổi ra mắt MV Tương tư nàng Ví, Giặm — kết hợp chất liệu dân ca Nghệ Tĩnh với EDM và rap.</p>
+
+        <p>Một cách làm mới khác là MV <strong>“Giận mà thương”</strong> của Hà Quỳnh Như (thuộc EP đầu tay <em>Gấy Nghệ</em>, tháng 11/2025), đặt phần rap tinh nghịch và nhịp điện tử trong mạch cảm xúc giận hờn, yêu thương vốn có của làn điệu gốc.</p>
+        <div class="photo-grid photo-grid--3">
+          <figure class="editorial-figure"><img src="assets/images/ch4-haquynhnhu-1.jpg" alt="Hà Quỳnh Như trong MV Giận mà thương 1" loading="lazy" decoding="async" class="zoomable" /></figure>
+          <figure class="editorial-figure"><img src="assets/images/ch4-haquynhnhu-2.jpg" alt="Hà Quỳnh Như trong MV Giận mà thương 2" loading="lazy" decoding="async" class="zoomable" /></figure>
+          <figure class="editorial-figure"><img src="assets/images/ch4-haquynhnhu-3.jpg" alt="Hà Quỳnh Như trong MV Giận mà thương 3" loading="lazy" decoding="async" class="zoomable" /></figure>
+        </div>
+        <p class="grid-caption">Hình ảnh Hà Quỳnh Như trong MV “Giận mà thương” — đưa chất liệu dân gian đến gần hơn với thế hệ trẻ.</p>
+
+        <p>Dẫu vậy, làm mới di sản không đồng nghĩa với việc thay đổi tùy tiện những giá trị vốn có. Điều quan trọng là người sáng tạo cần hiểu rõ chất liệu mình sử dụng, để sự đổi mới không làm đứt gãy mối liên hệ với cội nguồn văn hóa mà đưa công chúng trở về gần hơn với những làn điệu truyền thống.</p>
+
+        <!-- Mục 3: GIỮ MẠCH NGUỒN + HIGHLIGHT BOX -->
+        <h2 class="section-heading">Giữ mạch nguồn, nối dài câu hát</h2>
+
+        <aside class="highlight-box" aria-label="Con số nổi bật">
+          <div class="highlight-stats">
+            <div class="stat-item">
+              <strong>34</strong>
+              <span>Thành viên CLB Dân ca Ví, Giặm trẻ Hà Tĩnh (13/3/2025)</span>
+            </div>
+            <div class="stat-item">
+              <strong>~90</strong>
+              <span>Học viên lớp truyền dạy Ví, Giặm tại Nghệ An (24–28/10/2025)</span>
+            </div>
+            <div class="stat-item">
+              <strong>35</strong>
+              <span>Câu lạc bộ dân ca cùng tham gia bồi dưỡng hạt nhân</span>
+            </div>
+          </div>
+          <p>
+            “34 thành viên tham gia Câu lạc bộ Dân ca Ví, Giặm trẻ Hà Tĩnh khi ra mắt ngày 13/3/2025. Trong khi đó, lớp truyền dạy Ví, Giặm tại Nghệ An diễn ra từ ngày 24–28/10/2025 đã quy tụ gần 90 học viên thuộc 35 câu lạc bộ. Cùng với hoạt động truyền dạy của nghệ nhân, các mô hình câu lạc bộ dân ca trong trường học đang mở rộng cơ hội để học sinh tiếp xúc, thực hành và nuôi dưỡng tình yêu với di sản.”
+          </p>
+        </aside>
+
+        <p>Một làn điệu dân ca chỉ thực sự sống khi vẫn có người cất lên và có người muốn lắng nghe. Hành trình tiếp nối Ví, Giặm hôm nay không còn là câu chuyện của riêng những nghệ nhân lớn tuổi mà đã có sự chung tay mạnh mẽ của thế hệ trẻ, các lớp tập huấn chuyên sâu và mô hình câu lạc bộ trong nhà trường.</p>
+
+        <figure class="editorial-figure">
+          <img src="assets/images/ch4-loptruyenday.jpg" alt="Lớp truyền dạy dân ca Ví, Giặm Nghệ Tĩnh năm 2025" loading="lazy" decoding="async" class="zoomable" />
+          <figcaption>Lớp truyền dạy cho các câu lạc bộ dân ca Ví, Giặm Nghệ Tĩnh năm 2025 do Trung tâm Nghệ thuật Truyền thống Nghệ An tổ chức (24–28/10/2025).</figcaption>
+        </figure>
+
+        <p>Tại Trường Tiểu học Tô Hiến Thành (Hà Tĩnh), câu lạc bộ Dân ca Ví, Giặm đã trở thành nơi tập hợp những học sinh yêu thích làn điệu quê hương, cùng lắng nghe, ghi nhớ và cất tiếng hát trong không khí thoải mái, tự nhiên.</p>
+
+        <div class="photo-grid photo-grid--2">
+          <figure class="editorial-figure"><img src="assets/images/ch4-tohienthanh-1.jpg" alt="Học sinh Trường Tiểu học Tô Hiến Thành học hát Ví, Giặm 1" loading="lazy" decoding="async" class="zoomable" /></figure>
+          <figure class="editorial-figure"><img src="assets/images/ch4-tohienthanh-2.jpg" alt="Học sinh Trường Tiểu học Tô Hiến Thành học hát Ví, Giặm 2" loading="lazy" decoding="async" class="zoomable" /></figure>
+        </div>
+        <p class="grid-caption">Giáo viên hướng dẫn học sinh Trường Tiểu học Tô Hiến Thành, Hà Tĩnh tìm hiểu dân ca Ví, Giặm trong giờ học.</p>
+
+        <div class="ending-note">
+          <p class="ending-note__script">Một di sản không thể sống mãi chỉ bằng ký ức về quá khứ…</p>
+          <p>Di sản cần có người hát hôm nay và người muốn nghe vào ngày mai. Dù không gian diễn xướng thay đổi, dù cách thưởng thức có khác đi, tiếng nói và tâm hồn người xứ Nghệ Tĩnh vẫn có thể được nhận ra trong từng câu Ví, điệu Giặm. Giữ mạch nguồn ấy không chỉ là trách nhiệm của những nghệ nhân hay người làm công tác văn hóa, mà còn là sự chung tay của mỗi thế hệ để câu hát quê hương tiếp tục hiện diện trong đời sống.</p>
+        </div>
+      </article>
+    </section>
+  </main>
+
+  <!-- =========================================================
+       THANH ĐIỀU HƯỚNG DƯỚI (To hơn Trống Đọi Tam, nền xanh)
+  ========================================================== -->
+  <footer class="bottom-nav" role="contentinfo">
+    <div class="bottom-nav__inner container">
+      <div class="bottom-nav__controls" id="bottomNavControls"></div>
+      <div class="bottom-nav__chapters" aria-label="Chuyển nhanh giữa các chương">
+        <button type="button" class="bottom-pill" data-nav="home">Trang chủ</button>
+        <button type="button" class="bottom-pill" data-nav="chuong1">Chương I • Cội nguồn</button>
+        <button type="button" class="bottom-pill" data-nav="chuong2">Chương II • Làn điệu</button>
+        <button type="button" class="bottom-pill" data-nav="chuong3">Chương III • Người giữ lửa</button>
+        <button type="button" class="bottom-pill" data-nav="chuong4">Chương IV • Đương đại</button>
+      </div>
+      <p class="bottom-nav__credit">Megastory “Về Miền Ví Giặm Giận Thương” • Sản phẩm đồ họa đa phương tiện</p>
+    </div>
+  </footer>
+
+  <!-- Native Dialog Lightbox cho ảnh & tranh motion phát nhạc -->
+  <dialog id="mediaDialog" class="media-dialog" aria-modal="true">
+    <button type="button" class="dialog-close" id="dialogClose" aria-label="Đóng cửa sổ">✕</button>
+    <div class="dialog-body" id="dialogBody"></div>
+  </dialog>
+
+  <script src="js/media-config.js"></script>
+  <script src="js/data.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
